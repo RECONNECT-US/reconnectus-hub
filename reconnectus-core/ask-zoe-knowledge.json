@@ -1,0 +1,2936 @@
+{
+  "phone-help-centre": {
+    "topic": {
+      "id": "phone-help-centre",
+      "name": "Phone Help Centre",
+      "description": "Find help with everyday phone tasks and practise safely at your own pace.",
+      "programs": [],
+      "guidance": "Practise everyday smartphone tasks and build confidence using mobile services."
+    },
+    "entries": [
+      {
+        "tile": "phone-help-centre",
+        "program": "Phone Help Centre",
+        "keywords": "Phone Help Centre Phone Help Centre phone help centre",
+        "answer": "1. From the homepage, open Phone Help Centre.\n2. Choose Android phone or iPhone.\n3. Select a skill such as Phone, Settings or Messages.\n4. Follow the practice task on screen.",
+        "aliases": [
+          "Phone Help Centre",
+          "Phone Help Centre",
+          "phone help centre"
+        ],
+        "starter": true,
+        "path": "phone-help-centre/index.html"
+      },
+      {
+        "tile": "phone-help-centre",
+        "program": "Phone Help",
+        "keywords": "download app phone",
+        "answer": "Use the official app store on a real phone or the practice equivalent. Search for the app, check the developer and permissions, then install only if appropriate."
+      }
+    ]
+  },
+  "business-funding-directory": {
+    "topic": {
+      "id": "business-funding-directory",
+      "name": "Business & Funding Support",
+      "description": "Find business advice, funding and self-employment support. Save useful organisations.",
+      "programs": [],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "business-funding-directory",
+        "program": "Business & Funding Support",
+        "keywords": "Business & Funding Support Business & Funding Support business funding directory",
+        "answer": "1. From the homepage, open Business & Funding Support.\n2. Choose a category such as Funding, Business or Training.\n3. Read the matching support listings.\n4. Select a relevant service for more information.",
+        "aliases": [
+          "Business & Funding Support",
+          "Business & Funding Support",
+          "business funding directory"
+        ],
+        "starter": true,
+        "path": "business-funding-directory/index.html"
+      }
+    ]
+  },
+  "settings-practice": {
+    "topic": {
+      "id": "settings-practice",
+      "name": "Settings Practice",
+      "description": "Practise Android and iPhone settings, with tasks and progress saved to your account.",
+      "programs": [],
+      "guidance": "Explore Wi-Fi, Bluetooth, notifications, privacy and accessibility without changing your real device."
+    },
+    "entries": [
+      {
+        "tile": "settings-practice",
+        "program": "Settings Practice",
+        "keywords": "Settings Practice Settings Practice settings practice",
+        "answer": "1. From the homepage, open Settings Practice.\n2. Choose Android or iPhone.\n3. Open Tasks and select a practice task.\n4. Use the simulated phone settings to complete it; use Help if needed.",
+        "aliases": [
+          "Settings Practice",
+          "Settings Practice",
+          "settings practice"
+        ],
+        "starter": true,
+        "path": "settings-practice/index.html"
+      },
+      {
+        "tile": "settings-practice",
+        "program": "Settings Practice",
+        "keywords": "connect wifi wi-fi wireless internet",
+        "answer": "Open the practice Settings screen. On Android look for Connections then Wi-Fi; on iPhone look for Wi-Fi. Turn it on, select the practice network and enter the example password if requested. Check the connected status."
+      },
+      {
+        "tile": "settings-practice",
+        "program": "Settings Practice",
+        "keywords": "bluetooth pair headphones",
+        "answer": "Open Settings and find Bluetooth. Turn it on, put the practice accessory into pairing mode and select it from the available devices. Confirm pairing."
+      },
+      {
+        "tile": "settings-practice",
+        "program": "Settings Practice",
+        "keywords": "notifications privacy permissions",
+        "answer": "Open Settings and find Notifications or Privacy. Select an app and review the permissions or alerts. Allow only what is needed. Practise in the simulator before changing a real device."
+      }
+    ]
+  },
+  "reconnect-us-information": {
+    "topic": {
+      "id": "reconnect-us-information",
+      "name": "RECONNECT-US Information",
+      "description": "Main RECONNECT-US information pages and general overview content.",
+      "programs": [],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "reconnect-us-information",
+        "program": "RECONNECT-US Information",
+        "keywords": "RECONNECT-US Information Information reconnect us information",
+        "answer": "1. From the homepage, open RECONNECT-US Information.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Information",
+          "Information",
+          "reconnect us information"
+        ],
+        "starter": true,
+        "path": "reconnect-us-information/index.html"
+      }
+    ]
+  },
+  "policies": {
+    "topic": {
+      "id": "policies",
+      "name": "Policies",
+      "description": "Policies, procedures, safeguarding and key working documents.",
+      "programs": [
+        {
+          "name": "RECONNECT-US Code of Conduct & Behaviour Policy",
+          "description": "",
+          "path": "policies/code-of-conduct.html"
+        },
+        {
+          "name": "RECONNECT-US Complaints Policy",
+          "description": "",
+          "path": "policies/complaints.html"
+        },
+        {
+          "name": "RECONNECT-US Equal Opportunities & Diversity Policy",
+          "description": "",
+          "path": "policies/equality.html"
+        },
+        {
+          "name": "RECONNECT-US Data Protection Policy",
+          "description": "",
+          "path": "policies/gdpr.html"
+        },
+        {
+          "name": "RECONNECT-US Prevent Policy",
+          "description": "",
+          "path": "policies/prevent.html"
+        },
+        {
+          "name": "RECONNECT-US Reporting Online Safety Issues Policy",
+          "description": "",
+          "path": "policies/reporting.html"
+        },
+        {
+          "name": "RECONNECT-US – Safeguarding Policy",
+          "description": "",
+          "path": "policies/safeguarding.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "policies",
+        "program": "RECONNECT-US Code of Conduct & Behaviour Policy",
+        "keywords": "RECONNECT-US Code of Conduct & Behaviour Policy Code of Conduct & Behaviour Policy code of conduct",
+        "answer": "1. From the homepage, open Policies, then select RECONNECT-US Code of Conduct & Behaviour Policy.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Code of Conduct & Behaviour Policy",
+          "Code of Conduct & Behaviour Policy",
+          "code of conduct"
+        ],
+        "starter": true,
+        "path": "policies/code-of-conduct.html"
+      },
+      {
+        "tile": "policies",
+        "program": "RECONNECT-US Complaints Policy",
+        "keywords": "RECONNECT-US Complaints Policy Complaints Policy complaints",
+        "answer": "1. From the homepage, open Policies, then select RECONNECT-US Complaints Policy.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Complaints Policy",
+          "Complaints Policy",
+          "complaints"
+        ],
+        "starter": true,
+        "path": "policies/complaints.html"
+      },
+      {
+        "tile": "policies",
+        "program": "RECONNECT-US Equal Opportunities & Diversity Policy",
+        "keywords": "RECONNECT-US Equal Opportunities & Diversity Policy Equal Opportunities & Diversity Policy equality",
+        "answer": "1. From the homepage, open Policies, then select RECONNECT-US Equal Opportunities & Diversity Policy.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Equal Opportunities & Diversity Policy",
+          "Equal Opportunities & Diversity Policy",
+          "equality"
+        ],
+        "starter": true,
+        "path": "policies/equality.html"
+      },
+      {
+        "tile": "policies",
+        "program": "RECONNECT-US Data Protection Policy",
+        "keywords": "RECONNECT-US Data Protection Policy Data Protection Policy gdpr",
+        "answer": "1. From the homepage, open Policies, then select RECONNECT-US Data Protection Policy.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Data Protection Policy",
+          "Data Protection Policy",
+          "gdpr"
+        ],
+        "starter": true,
+        "path": "policies/gdpr.html"
+      },
+      {
+        "tile": "policies",
+        "program": "RECONNECT-US Prevent Policy",
+        "keywords": "RECONNECT-US Prevent Policy Prevent Policy prevent",
+        "answer": "1. From the homepage, open Policies, then select RECONNECT-US Prevent Policy.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Prevent Policy",
+          "Prevent Policy",
+          "prevent"
+        ],
+        "starter": true,
+        "path": "policies/prevent.html"
+      },
+      {
+        "tile": "policies",
+        "program": "RECONNECT-US Reporting Online Safety Issues Policy",
+        "keywords": "RECONNECT-US Reporting Online Safety Issues Policy Reporting Online Safety Issues Policy reporting",
+        "answer": "1. From the homepage, open Policies, then select RECONNECT-US Reporting Online Safety Issues Policy.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Reporting Online Safety Issues Policy",
+          "Reporting Online Safety Issues Policy",
+          "reporting"
+        ],
+        "starter": true,
+        "path": "policies/reporting.html"
+      },
+      {
+        "tile": "policies",
+        "program": "RECONNECT-US – Safeguarding Policy",
+        "keywords": "RECONNECT-US – Safeguarding Policy Safeguarding Policy safeguarding",
+        "answer": "1. From the homepage, open Policies, then select RECONNECT-US – Safeguarding Policy.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US – Safeguarding Policy",
+          "Safeguarding Policy",
+          "safeguarding"
+        ],
+        "starter": true,
+        "path": "policies/safeguarding.html"
+      }
+    ]
+  },
+  "reconnectuslearning": {
+    "topic": {
+      "id": "reconnectuslearning",
+      "name": "RECONNECT-US Learning",
+      "description": "Main learning section including your learning apps and training content.",
+      "programs": [
+        {
+          "name": "RECONNECT-US Learning – Offline Trainer",
+          "description": "",
+          "path": "reconnectuslearning/learning.html"
+        },
+        {
+          "name": "RECONNECT-US — Life After Prison Learning",
+          "description": "",
+          "path": "reconnectuslearning/prison.html"
+        }
+      ],
+      "guidance": "Practise email, online forms, file uploads and everyday digital independence. AI learning can help you practise prompts and check answers."
+    },
+    "entries": [
+      {
+        "tile": "reconnectuslearning",
+        "program": "RECONNECT-US Learning – Offline Trainer",
+        "keywords": "RECONNECT-US Learning – Offline Trainer Learning – Offline Trainer learning",
+        "answer": "1. From the homepage, open RECONNECT-US Learning, then select RECONNECT-US Learning – Offline Trainer.\n2. Choose a module and select Open module.\n3. Select Start activity.\n4. Complete the task and use Check answer where shown.",
+        "aliases": [
+          "RECONNECT-US Learning – Offline Trainer",
+          "Learning – Offline Trainer",
+          "learning"
+        ],
+        "starter": true,
+        "path": "reconnectuslearning/learning.html"
+      },
+      {
+        "tile": "reconnectuslearning",
+        "program": "RECONNECT-US — Life After Prison Learning",
+        "keywords": "RECONNECT-US — Life After Prison Learning Life After Prison Learning prison",
+        "answer": "1. From the homepage, open RECONNECT-US Learning, then select RECONNECT-US — Life After Prison Learning.\n2. Select a module.\n3. Read the question and choose your answer.\n4. Select Next question to continue.",
+        "aliases": [
+          "RECONNECT-US — Life After Prison Learning",
+          "Life After Prison Learning",
+          "prison"
+        ],
+        "starter": true,
+        "path": "reconnectuslearning/prison.html"
+      },
+      {
+        "tile": "reconnectuslearning",
+        "program": "House & Garden Designer",
+        "keywords": "curved bendy garden path",
+        "answer": "Open the garden or path tools. Choose a curved path option if available. Place points along the desired route, adjust the curve and inspect the result in 3D. This is a suggested workflow; the installed controls have not been verified."
+      },
+      {
+        "tile": "reconnectuslearning",
+        "program": "House & Garden Designer",
+        "keywords": "walk through door 3d",
+        "answer": "Switch to the 3D or walkthrough view if available. Navigate towards a doorway and inspect the interior. Return to build mode to adjust objects."
+      },
+      {
+        "tile": "reconnectuslearning",
+        "program": "AI training",
+        "keywords": "write good prompt artificial intelligence",
+        "answer": "State your goal, give relevant context, specify the desired format and constraints. For example, ask for a polite email in plain English under 100 words. Check the result for errors and avoid sharing sensitive information."
+      },
+      {
+        "tile": "reconnectuslearning",
+        "program": "Document Upload & File Skills",
+        "keywords": "upload cv attachment file document",
+        "answer": "Save the practice CV with a clear filename. In the form choose Upload or Browse. Locate the file, select it and confirm. Check the filename and any size or format restrictions before submitting."
+      }
+    ]
+  },
+  "games": {
+    "topic": {
+      "id": "games",
+      "name": "Games",
+      "description": "Interactive games and learning activities.",
+      "programs": [
+        {
+          "name": "Classic Backgammon",
+          "description": "",
+          "path": "games/backgammon/index.html"
+        },
+        {
+          "name": "RECONNECT-US | Ball Sort — Cloud Fix 2",
+          "description": "",
+          "path": "games/ballsort/index.html"
+        },
+        {
+          "name": "RECONNECT-US Classic Chess",
+          "description": "",
+          "path": "games/classic-chess/index.html"
+        },
+        {
+          "name": "RECONNECT-US Time Learning Clock Challenge",
+          "description": "",
+          "path": "games/clock/index.html"
+        },
+        {
+          "name": "RECONNECT-US | Dominoes",
+          "description": "",
+          "path": "games/dominoes/index.html"
+        },
+        {
+          "name": "RECONNECT-US Draughts",
+          "description": "",
+          "path": "games/draughts-chess/index.html"
+        },
+        {
+          "name": "RECONNECT-US Drag & Drop Money Builder",
+          "description": "",
+          "path": "games/money/index.html"
+        },
+        {
+          "name": "Word Board | RECONNECT-US",
+          "description": "",
+          "path": "games/word-board/index.html"
+        },
+        {
+          "name": "RECONNECT-US Wordsearch – Final Version",
+          "description": "",
+          "path": "games/wordsearch/index.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "games",
+        "program": "Classic Backgammon",
+        "keywords": "Classic Backgammon Classic Backgammon backgammon",
+        "answer": "1. From the homepage, open Games, then select Classic Backgammon.\n2. Select Play Against Computer.\n3. Roll Dice, then move your pieces according to the dice and legal moves.\n4. Continue until the game finishes.",
+        "aliases": [
+          "Classic Backgammon",
+          "Classic Backgammon",
+          "backgammon"
+        ],
+        "starter": true,
+        "path": "games/backgammon/index.html"
+      },
+      {
+        "tile": "games",
+        "program": "RECONNECT-US | Ball Sort — Cloud Fix 2",
+        "keywords": "RECONNECT-US | Ball Sort — Cloud Fix 2 Ball Sort ballsort",
+        "answer": "1. From the homepage, open Games, then select RECONNECT-US | Ball Sort — Cloud Fix 2.\n2. Start or continue your game.\n3. Select a tube and then another tube to move a ball where allowed.\n4. Sort the balls into matching colours.",
+        "aliases": [
+          "RECONNECT-US | Ball Sort — Cloud Fix 2",
+          "Ball Sort",
+          "ballsort"
+        ],
+        "starter": true,
+        "path": "games/ballsort/index.html"
+      },
+      {
+        "tile": "games",
+        "program": "RECONNECT-US Classic Chess",
+        "keywords": "RECONNECT-US Classic Chess Classic Chess classic chess chess",
+        "answer": "1. From the homepage, open Games, then select RECONNECT-US Classic Chess.\n2. Choose Computer mode.\n3. Select a chess piece and a legal destination square.\n4. Take turns and try to checkmate the opposing king.\n5. Use How to play for help.",
+        "aliases": [
+          "RECONNECT-US Classic Chess",
+          "Classic Chess",
+          "classic chess",
+          "chess"
+        ],
+        "starter": true,
+        "path": "games/classic-chess/index.html"
+      },
+      {
+        "tile": "games",
+        "program": "RECONNECT-US Time Learning Clock Challenge",
+        "keywords": "RECONNECT-US Time Learning Clock Challenge Time Learning Clock Challenge clock",
+        "answer": "1. From the homepage, open Games, then select RECONNECT-US Time Learning Clock Challenge.\n2. Choose Training or Test and a difficulty.\n3. Follow the clock task and adjust or read the time as instructed.",
+        "aliases": [
+          "RECONNECT-US Time Learning Clock Challenge",
+          "Time Learning Clock Challenge",
+          "clock"
+        ],
+        "starter": true,
+        "path": "games/clock/index.html"
+      },
+      {
+        "tile": "games",
+        "program": "RECONNECT-US | Dominoes",
+        "keywords": "RECONNECT-US | Dominoes Dominoes dominoes",
+        "answer": "1. From the homepage, open Games, then select RECONNECT-US | Dominoes.\n2. Choose a difficulty.\n3. Select a domino from your hand and match its number to an available end.\n4. Follow the on-screen turn instructions.",
+        "aliases": [
+          "RECONNECT-US | Dominoes",
+          "Dominoes",
+          "dominoes"
+        ],
+        "starter": true,
+        "path": "games/dominoes/index.html"
+      },
+      {
+        "tile": "games",
+        "program": "RECONNECT-US Draughts",
+        "keywords": "RECONNECT-US Draughts Draughts draughts chess draughts checkers",
+        "answer": "1. From the homepage, open Games, then select RECONNECT-US Draughts.\n2. Use Computer mode.\n3. Select a piece and a legal diagonal destination.\n4. Capture opposing pieces when possible.\n5. Use the help button if needed.",
+        "aliases": [
+          "RECONNECT-US Draughts",
+          "Draughts",
+          "draughts chess",
+          "draughts",
+          "checkers"
+        ],
+        "starter": true,
+        "path": "games/draughts-chess/index.html"
+      },
+      {
+        "tile": "games",
+        "program": "RECONNECT-US Drag & Drop Money Builder",
+        "keywords": "RECONNECT-US Drag & Drop Money Builder Drag & Drop Money Builder money",
+        "answer": "1. From the homepage, open Games, then select RECONNECT-US Drag & Drop Money Builder.\n2. Choose Training or Test and a difficulty.\n3. Complete the money task shown.\n4. Select CHECK to review your answer.",
+        "aliases": [
+          "RECONNECT-US Drag & Drop Money Builder",
+          "Drag & Drop Money Builder",
+          "money"
+        ],
+        "starter": true,
+        "path": "games/money/index.html"
+      },
+      {
+        "tile": "games",
+        "program": "Word Board | RECONNECT-US",
+        "keywords": "Word Board | RECONNECT-US Word Board word board scrabble word board",
+        "answer": "1. From the homepage, open Games, then select Word Board | RECONNECT-US.\n2. Select Start game.\n3. Place letters from your rack on the board to form a word.\n4. Select Play word to submit it; use Recall if you need to change your placement.",
+        "aliases": [
+          "Word Board | RECONNECT-US",
+          "Word Board",
+          "word board",
+          "scrabble",
+          "word board"
+        ],
+        "starter": true,
+        "path": "games/word-board/index.html"
+      },
+      {
+        "tile": "games",
+        "program": "RECONNECT-US Wordsearch – Final Version",
+        "keywords": "RECONNECT-US Wordsearch – Final Version Wordsearch – Final Version wordsearch",
+        "answer": "1. From the homepage, open Games, then select RECONNECT-US Wordsearch – Final Version.\n2. Start or continue a game and choose a difficulty.\n3. Find the words in the grid and select their letters.\n4. Continue until all words are found.",
+        "aliases": [
+          "RECONNECT-US Wordsearch – Final Version",
+          "Wordsearch – Final Version",
+          "wordsearch"
+        ],
+        "starter": true,
+        "path": "games/wordsearch/index.html"
+      },
+      {
+        "tile": "games",
+        "program": "Chess",
+        "keywords": "move pieces chess",
+        "answer": "Select a piece and a legal destination square. Protect your king and plan ahead. If the game highlights legal moves, use them to practise. Multiplayer requires authorised arrangements."
+      }
+    ]
+  },
+  "rubiks-cube-centre": {
+    "topic": {
+      "id": "rubiks-cube-centre",
+      "name": "Rubik's Cube Centre",
+      "description": "Cube Solver and Cube Patterns & Designs in one dedicated hub.",
+      "programs": [
+        {
+          "name": "RECONNECT-US Cube Patterns & Designs",
+          "description": "",
+          "path": "rubiks-cube-centre/cube-patterns/index.html"
+        },
+        {
+          "name": "RECONNECT-US Rubik's Cube Solver - Solver Fix Build",
+          "description": "",
+          "path": "rubiks-cube-centre/cube-solver/index.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "rubiks-cube-centre",
+        "program": "RECONNECT-US Cube Patterns & Designs",
+        "keywords": "RECONNECT-US Cube Patterns & Designs Cube Patterns & Designs cube patterns",
+        "answer": "1. From the homepage, open Rubik's Cube Centre, then select RECONNECT-US Cube Patterns & Designs.\n2. Choose a pattern.\n3. Follow the displayed cube moves.\n4. Use Previous or the navigation controls to work through the pattern.",
+        "aliases": [
+          "RECONNECT-US Cube Patterns & Designs",
+          "Cube Patterns & Designs",
+          "cube patterns"
+        ],
+        "starter": true,
+        "path": "rubiks-cube-centre/cube-patterns/index.html"
+      },
+      {
+        "tile": "rubiks-cube-centre",
+        "program": "RECONNECT-US Rubik's Cube Solver - Solver Fix Build",
+        "keywords": "RECONNECT-US Rubik's Cube Solver - Solver Fix Build Rubik's Cube Solver cube solver",
+        "answer": "1. From the homepage, open Rubik's Cube Centre, then select RECONNECT-US Rubik's Cube Solver - Solver Fix Build.\n2. Enter the colours of your real cube using the on-screen cube.\n3. Select Check Cube.\n4. Follow the solution instructions if the cube is valid.",
+        "aliases": [
+          "RECONNECT-US Rubik's Cube Solver - Solver Fix Build",
+          "Rubik's Cube Solver",
+          "cube solver"
+        ],
+        "starter": true,
+        "path": "rubiks-cube-centre/cube-solver/index.html"
+      },
+      {
+        "tile": "rubiks-cube-centre",
+        "program": "Cube Solver",
+        "keywords": "solve cube colours",
+        "answer": "Record the colours on each face accurately. Follow the solver’s instructions one move at a time and check the cube orientation before each move."
+      }
+    ]
+  },
+  "forms": {
+    "topic": {
+      "id": "forms",
+      "name": "Forms",
+      "description": "Forms, feedback and support documents.",
+      "programs": [
+        {
+          "name": "Citizens Advice Self-Help Form",
+          "description": "",
+          "path": "forms/citizens.html"
+        },
+        {
+          "name": "Device Help Support",
+          "description": "",
+          "path": "forms/device.html"
+        },
+        {
+          "name": "Email Help Support",
+          "description": "",
+          "path": "forms/email.html"
+        },
+        {
+          "name": "RECONNECT-US Feedback Form",
+          "description": "",
+          "path": "forms/feedback_form.html"
+        },
+        {
+          "name": "GOV.UK Self-Help Form",
+          "description": "",
+          "path": "forms/govuk.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "forms",
+        "program": "Citizens Advice Self-Help Form",
+        "keywords": "Citizens Advice Self-Help Form Citizens Advice Self-Help Form citizens",
+        "answer": "1. From the homepage, open Forms, then select Citizens Advice Self-Help Form.\n2. Read the form instructions.\n3. Complete the relevant fields with appropriate information.\n4. Review your answers before using any available submission or saving option.",
+        "aliases": [
+          "Citizens Advice Self-Help Form",
+          "Citizens Advice Self-Help Form",
+          "citizens"
+        ],
+        "starter": true,
+        "path": "forms/citizens.html"
+      },
+      {
+        "tile": "forms",
+        "program": "Device Help Support",
+        "keywords": "Device Help Support Device Help Support device",
+        "answer": "1. From the homepage, open Forms, then select Device Help Support.\n2. Read the form instructions.\n3. Complete the relevant fields with appropriate information.\n4. Review your answers before using any available submission or saving option.",
+        "aliases": [
+          "Device Help Support",
+          "Device Help Support",
+          "device"
+        ],
+        "starter": true,
+        "path": "forms/device.html"
+      },
+      {
+        "tile": "forms",
+        "program": "Email Help Support",
+        "keywords": "Email Help Support Email Help Support email",
+        "answer": "1. From the homepage, open Forms, then select Email Help Support.\n2. Read the form instructions.\n3. Complete the relevant fields with appropriate information.\n4. Review your answers before using any available submission or saving option.",
+        "aliases": [
+          "Email Help Support",
+          "Email Help Support",
+          "email"
+        ],
+        "starter": true,
+        "path": "forms/email.html"
+      },
+      {
+        "tile": "forms",
+        "program": "RECONNECT-US Feedback Form",
+        "keywords": "RECONNECT-US Feedback Form Feedback Form feedback_form",
+        "answer": "1. From the homepage, open Forms, then select RECONNECT-US Feedback Form.\n2. Complete the feedback questions.\n3. Review your answers.\n4. Use Save form or Download PDF if required.",
+        "aliases": [
+          "RECONNECT-US Feedback Form",
+          "Feedback Form",
+          "feedback_form"
+        ],
+        "starter": true,
+        "path": "forms/feedback_form.html"
+      },
+      {
+        "tile": "forms",
+        "program": "GOV.UK Self-Help Form",
+        "keywords": "GOV.UK Self-Help Form GOV.UK Self-Help Form govuk",
+        "answer": "1. From the homepage, open Forms, then select GOV.UK Self-Help Form.\n2. Read the form instructions.\n3. Complete the relevant fields with appropriate information.\n4. Review your answers before using any available submission or saving option.",
+        "aliases": [
+          "GOV.UK Self-Help Form",
+          "GOV.UK Self-Help Form",
+          "govuk"
+        ],
+        "starter": true,
+        "path": "forms/govuk.html"
+      },
+      {
+        "tile": "forms",
+        "program": "Online Forms Practice",
+        "keywords": "complete application required fields submit",
+        "answer": "Read the instructions. Enter fictional details into required fields, choose dropdown options and attach practice documents if requested. Review everything before submitting and look for confirmation."
+      }
+    ]
+  },
+  "info": {
+    "topic": {
+      "id": "info",
+      "name": "Information & Support",
+      "description": "Information pages, posters and public-facing support content.",
+      "programs": [],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "info",
+        "program": "Information & Support",
+        "keywords": "Information & Support Information & Support info",
+        "answer": "1. From the homepage, open Information & Support.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Information & Support",
+          "Information & Support",
+          "info"
+        ],
+        "starter": true,
+        "path": "info/index.html"
+      }
+    ]
+  },
+  "information": {
+    "topic": {
+      "id": "information",
+      "name": "Information & Support",
+      "description": "",
+      "programs": [
+        {
+          "name": "Digital Skills Support | Reconnect Us",
+          "description": "",
+          "path": "info/01-digital-skills.html"
+        },
+        {
+          "name": "Stay Safe Online | Reconnect Us",
+          "description": "",
+          "path": "info/02-online-safety.html"
+        },
+        {
+          "name": "Support for Life After Prison | Reconnect Us",
+          "description": "",
+          "path": "info/03-life-after-prison.html"
+        },
+        {
+          "name": "English & ESOL Support | Reconnect Us",
+          "description": "",
+          "path": "info/04-esol.html"
+        },
+        {
+          "name": "Help with NHS, GOV.UK and Essential Services | Reconnect Us",
+          "description": "",
+          "path": "info/05-essential-services.html"
+        },
+        {
+          "name": "Reconnect with Community | Reconnect Us",
+          "description": "",
+          "path": "info/06-community.html"
+        },
+        {
+          "name": "Learning & Development | Reconnect Us",
+          "description": "",
+          "path": "info/07-learning.html"
+        },
+        {
+          "name": "Volunteer with Reconnect Us | Reconnect Us",
+          "description": "",
+          "path": "info/08-volunteer.html"
+        },
+        {
+          "name": "Reconnect Us Support Hub | Reconnect Us",
+          "description": "",
+          "path": "info/09-support-hub.html"
+        },
+        {
+          "name": "Reconnect Us Chess Club",
+          "description": "",
+          "path": "info/10-chess-club.html"
+        },
+        {
+          "name": "RECONNECT-US Friendly Help with Digital Technology",
+          "description": "",
+          "path": "info/11-friendly-help.html"
+        }
+      ]
+    },
+    "entries": [
+      {
+        "tile": "information",
+        "program": "Digital Skills Support | Reconnect Us",
+        "keywords": "Digital Skills Support | Reconnect Us Digital Skills Support | Reconnect Us 01 digital skills",
+        "answer": "1. From the homepage, open Information & Support, then select Digital Skills Support | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Digital Skills Support | Reconnect Us",
+          "Digital Skills Support | Reconnect Us",
+          "01 digital skills"
+        ],
+        "starter": true,
+        "path": "info/01-digital-skills.html"
+      },
+      {
+        "tile": "information",
+        "program": "Stay Safe Online | Reconnect Us",
+        "keywords": "Stay Safe Online | Reconnect Us Stay Safe Online | Reconnect Us 02 online safety",
+        "answer": "1. From the homepage, open Information & Support, then select Stay Safe Online | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Stay Safe Online | Reconnect Us",
+          "Stay Safe Online | Reconnect Us",
+          "02 online safety"
+        ],
+        "starter": true,
+        "path": "info/02-online-safety.html"
+      },
+      {
+        "tile": "information",
+        "program": "Support for Life After Prison | Reconnect Us",
+        "keywords": "Support for Life After Prison | Reconnect Us Support for Life After Prison | Reconnect Us 03 life after prison",
+        "answer": "1. From the homepage, open Information & Support, then select Support for Life After Prison | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Support for Life After Prison | Reconnect Us",
+          "Support for Life After Prison | Reconnect Us",
+          "03 life after prison"
+        ],
+        "starter": true,
+        "path": "info/03-life-after-prison.html"
+      },
+      {
+        "tile": "information",
+        "program": "English & ESOL Support | Reconnect Us",
+        "keywords": "English & ESOL Support | Reconnect Us English & ESOL Support | Reconnect Us 04 esol",
+        "answer": "1. From the homepage, open Information & Support, then select English & ESOL Support | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "English & ESOL Support | Reconnect Us",
+          "English & ESOL Support | Reconnect Us",
+          "04 esol"
+        ],
+        "starter": true,
+        "path": "info/04-esol.html"
+      },
+      {
+        "tile": "information",
+        "program": "Help with NHS, GOV.UK and Essential Services | Reconnect Us",
+        "keywords": "Help with NHS, GOV.UK and Essential Services | Reconnect Us Help with NHS, GOV.UK and Essential Services | Reconnect Us 05 essential services",
+        "answer": "1. From the homepage, open Information & Support, then select Help with NHS, GOV.UK and Essential Services | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Help with NHS, GOV.UK and Essential Services | Reconnect Us",
+          "Help with NHS, GOV.UK and Essential Services | Reconnect Us",
+          "05 essential services"
+        ],
+        "starter": true,
+        "path": "info/05-essential-services.html"
+      },
+      {
+        "tile": "information",
+        "program": "Reconnect with Community | Reconnect Us",
+        "keywords": "Reconnect with Community | Reconnect Us Reconnect with Community | Reconnect Us 06 community",
+        "answer": "1. From the homepage, open Information & Support, then select Reconnect with Community | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Reconnect with Community | Reconnect Us",
+          "Reconnect with Community | Reconnect Us",
+          "06 community"
+        ],
+        "starter": true,
+        "path": "info/06-community.html"
+      },
+      {
+        "tile": "information",
+        "program": "Learning & Development | Reconnect Us",
+        "keywords": "Learning & Development | Reconnect Us Learning & Development | Reconnect Us 07 learning",
+        "answer": "1. From the homepage, open Information & Support, then select Learning & Development | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Learning & Development | Reconnect Us",
+          "Learning & Development | Reconnect Us",
+          "07 learning"
+        ],
+        "starter": true,
+        "path": "info/07-learning.html"
+      },
+      {
+        "tile": "information",
+        "program": "Volunteer with Reconnect Us | Reconnect Us",
+        "keywords": "Volunteer with Reconnect Us | Reconnect Us Volunteer with Reconnect Us | Reconnect Us 08 volunteer",
+        "answer": "1. From the homepage, open Information & Support, then select Volunteer with Reconnect Us | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Volunteer with Reconnect Us | Reconnect Us",
+          "Volunteer with Reconnect Us | Reconnect Us",
+          "08 volunteer"
+        ],
+        "starter": true,
+        "path": "info/08-volunteer.html"
+      },
+      {
+        "tile": "information",
+        "program": "Reconnect Us Support Hub | Reconnect Us",
+        "keywords": "Reconnect Us Support Hub | Reconnect Us Reconnect Us Support Hub | Reconnect Us 09 support hub",
+        "answer": "1. From the homepage, open Information & Support, then select Reconnect Us Support Hub | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Reconnect Us Support Hub | Reconnect Us",
+          "Reconnect Us Support Hub | Reconnect Us",
+          "09 support hub"
+        ],
+        "starter": true,
+        "path": "info/09-support-hub.html"
+      },
+      {
+        "tile": "information",
+        "program": "Reconnect Us Chess Club",
+        "keywords": "Reconnect Us Chess Club Reconnect Us Chess Club 10 chess club",
+        "answer": "1. From the homepage, open Information & Support, then select Reconnect Us Chess Club.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Reconnect Us Chess Club",
+          "Reconnect Us Chess Club",
+          "10 chess club"
+        ],
+        "starter": true,
+        "path": "info/10-chess-club.html"
+      },
+      {
+        "tile": "information",
+        "program": "RECONNECT-US Friendly Help with Digital Technology",
+        "keywords": "RECONNECT-US Friendly Help with Digital Technology Friendly Help with Digital Technology 11 friendly help",
+        "answer": "1. From the homepage, open Information & Support, then select RECONNECT-US Friendly Help with Digital Technology.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Friendly Help with Digital Technology",
+          "Friendly Help with Digital Technology",
+          "11 friendly help"
+        ],
+        "starter": true,
+        "path": "info/11-friendly-help.html"
+      }
+    ]
+  },
+  "signposting-hub": {
+    "topic": {
+      "id": "signposting-hub",
+      "name": "RECONNECT-US Signposting Hub",
+      "description": "Support services, housing, food banks, mental health, LGBTQ+, domestic abuse, probation and community support.",
+      "programs": [],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "signposting-hub",
+        "program": "RECONNECT-US Signposting Hub",
+        "keywords": "RECONNECT-US Signposting Hub Signposting Hub signposting hub",
+        "answer": "1. From the homepage, open RECONNECT-US Signposting Hub.\n2. Choose the support you need using the available filters.\n3. Read the matching services.\n4. Use Print list if you need a copy.",
+        "aliases": [
+          "RECONNECT-US Signposting Hub",
+          "Signposting Hub",
+          "signposting hub"
+        ],
+        "starter": true,
+        "path": "signposting-hub/index.html"
+      }
+    ]
+  },
+  "financial-awareness": {
+    "topic": {
+      "id": "financial-awareness",
+      "name": "Financial Awareness",
+      "description": "Financial awareness learning, budgeting help, money confidence and everyday finance support tools.",
+      "programs": [
+        {
+          "name": "RECONNECT-US Benefits Maximiser Simulation",
+          "description": "",
+          "path": "financial-awareness/benefits-maximiser-simulation/index.html"
+        },
+        {
+          "name": "RECONNECT-US Credit Score Simulator",
+          "description": "",
+          "path": "financial-awareness/credit-score-simulator/index.html"
+        },
+        {
+          "name": "RECONNECT-US Financial Awareness Training Platform",
+          "description": "",
+          "path": "financial-awareness/financial-awareness-training/index.html"
+        },
+        {
+          "name": "RECONNECT-US Financial Survival Mode",
+          "description": "",
+          "path": "financial-awareness/financial-survival-mode/index.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "financial-awareness",
+        "program": "RECONNECT-US Benefits Maximiser Simulation",
+        "keywords": "RECONNECT-US Benefits Maximiser Simulation Benefits Maximiser Simulation benefits maximiser simulation",
+        "answer": "1. From the homepage, open Financial Awareness, then select RECONNECT-US Benefits Maximiser Simulation.\n2. Select Start simulation.\n3. Enter a practice scenario or choose an example.\n4. Select Run simulation and review the suggested support.",
+        "aliases": [
+          "RECONNECT-US Benefits Maximiser Simulation",
+          "Benefits Maximiser Simulation",
+          "benefits maximiser simulation"
+        ],
+        "starter": true,
+        "path": "financial-awareness/benefits-maximiser-simulation/index.html"
+      },
+      {
+        "tile": "financial-awareness",
+        "program": "RECONNECT-US Credit Score Simulator",
+        "keywords": "RECONNECT-US Credit Score Simulator Credit Score Simulator credit score simulator",
+        "answer": "1. From the homepage, open Financial Awareness, then select RECONNECT-US Credit Score Simulator.\n2. Choose a credit habit from the screen.\n3. Observe how the simulated score changes.\n4. Compare positive and negative habits.",
+        "aliases": [
+          "RECONNECT-US Credit Score Simulator",
+          "Credit Score Simulator",
+          "credit score simulator"
+        ],
+        "starter": true,
+        "path": "financial-awareness/credit-score-simulator/index.html"
+      },
+      {
+        "tile": "financial-awareness",
+        "program": "RECONNECT-US Financial Awareness Training Platform",
+        "keywords": "RECONNECT-US Financial Awareness Training Platform Financial Awareness Training Platform financial awareness training",
+        "answer": "1. From the homepage, open Financial Awareness, then select RECONNECT-US Financial Awareness Training Platform.\n2. Read the current training page.\n3. Complete any activity shown.\n4. Select Next to continue.",
+        "aliases": [
+          "RECONNECT-US Financial Awareness Training Platform",
+          "Financial Awareness Training Platform",
+          "financial awareness training"
+        ],
+        "starter": true,
+        "path": "financial-awareness/financial-awareness-training/index.html"
+      },
+      {
+        "tile": "financial-awareness",
+        "program": "RECONNECT-US Financial Survival Mode",
+        "keywords": "RECONNECT-US Financial Survival Mode Financial Survival Mode financial survival mode",
+        "answer": "1. From the homepage, open Financial Awareness, then select RECONNECT-US Financial Survival Mode.\n2. Choose a normal or tight month, or support mode.\n3. Make spending choices as the simulation progresses.\n4. Review your result at the end.",
+        "aliases": [
+          "RECONNECT-US Financial Survival Mode",
+          "Financial Survival Mode",
+          "financial survival mode"
+        ],
+        "starter": true,
+        "path": "financial-awareness/financial-survival-mode/index.html"
+      },
+      {
+        "tile": "financial-awareness",
+        "program": "Budgeting",
+        "keywords": "monthly budget income expenses money",
+        "answer": "List monthly take-home income. List essential bills, variable spending and savings. Subtract total spending from income. Adjust non-essential spending if the balance is negative. Use fictional amounts in practice."
+      }
+    ]
+  },
+  "useful": {
+    "topic": {
+      "id": "useful",
+      "name": "Useful Information",
+      "description": "Helpful guides, resources and important everyday information.",
+      "programs": [
+        {
+          "name": "RECONNECT-US | Simple Android Settings Guide",
+          "description": "",
+          "path": "useful/android-settings-walkthrough-reconnect-us.html"
+        },
+        {
+          "name": "Guide to Accessing Banking Apps | Reconnect Us",
+          "description": "",
+          "path": "useful/banking.html"
+        },
+        {
+          "name": "RECONNECT-US Computer Setup Guide",
+          "description": "",
+          "path": "useful/computersetup.html"
+        },
+        {
+          "name": "Tips for Email & Text Messages | Reconnect Us",
+          "description": "",
+          "path": "useful/emailtips.html"
+        },
+        {
+          "name": "Guide to Accessing a Gmail Account | Reconnect Us",
+          "description": "",
+          "path": "useful/gmail.html"
+        },
+        {
+          "name": "Guide to Accessing GOV.UK | Reconnect Us",
+          "description": "",
+          "path": "useful/govuk.html"
+        },
+        {
+          "name": "Guide to Kent Homechoice | Reconnect Us",
+          "description": "",
+          "path": "useful/homechoice.html"
+        },
+        {
+          "name": "Guide to Using Indeed | Reconnect Us",
+          "description": "",
+          "path": "useful/indeed.html"
+        },
+        {
+          "name": "RECONNECT-US | Simple iPhone Settings Guide",
+          "description": "",
+          "path": "useful/iphone-settings-walkthrough-reconnect-us.html"
+        },
+        {
+          "name": "RECONNECT-US Mobile Phone Setup Guide",
+          "description": "",
+          "path": "useful/mobilesetup.html"
+        },
+        {
+          "name": "Guide to Accessing the NHS App | Reconnect Us",
+          "description": "",
+          "path": "useful/nhs.html"
+        },
+        {
+          "name": "Guide to Accessing an Outlook Account | Reconnect Us",
+          "description": "",
+          "path": "useful/outlook.html"
+        },
+        {
+          "name": "Understanding Phishing | Reconnect Us",
+          "description": "",
+          "path": "useful/phishing.html"
+        },
+        {
+          "name": "Reconnect Us - Referral Form Guidance",
+          "description": "",
+          "path": "useful/referral.html"
+        },
+        {
+          "name": "Spotting Social Media Scammers | Reconnect Us",
+          "description": "",
+          "path": "useful/scam.html"
+        },
+        {
+          "name": "Reconnect Us - Learner Sign-Up Guidance",
+          "description": "",
+          "path": "useful/signup.html"
+        },
+        {
+          "name": "Stay Safe Online | Reconnect Us",
+          "description": "",
+          "path": "useful/staysafe.html"
+        },
+        {
+          "name": "Reconnect Us - Volunteer Application Guidance",
+          "description": "",
+          "path": "useful/volunteer.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "useful",
+        "program": "RECONNECT-US | Simple Android Settings Guide",
+        "keywords": "RECONNECT-US | Simple Android Settings Guide Simple Android Settings Guide android settings walkthrough reconnect us",
+        "answer": "1. From the homepage, open Useful Information, then select RECONNECT-US | Simple Android Settings Guide.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US | Simple Android Settings Guide",
+          "Simple Android Settings Guide",
+          "android settings walkthrough reconnect us"
+        ],
+        "starter": true,
+        "path": "useful/android-settings-walkthrough-reconnect-us.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Guide to Accessing Banking Apps | Reconnect Us",
+        "keywords": "Guide to Accessing Banking Apps | Reconnect Us Guide to Accessing Banking Apps | Reconnect Us banking",
+        "answer": "1. From the homepage, open Useful Information, then select Guide to Accessing Banking Apps | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Guide to Accessing Banking Apps | Reconnect Us",
+          "Guide to Accessing Banking Apps | Reconnect Us",
+          "banking"
+        ],
+        "starter": true,
+        "path": "useful/banking.html"
+      },
+      {
+        "tile": "useful",
+        "program": "RECONNECT-US Computer Setup Guide",
+        "keywords": "RECONNECT-US Computer Setup Guide Computer Setup Guide computersetup",
+        "answer": "1. From the homepage, open Useful Information, then select RECONNECT-US Computer Setup Guide.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Computer Setup Guide",
+          "Computer Setup Guide",
+          "computersetup"
+        ],
+        "starter": true,
+        "path": "useful/computersetup.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Tips for Email & Text Messages | Reconnect Us",
+        "keywords": "Tips for Email & Text Messages | Reconnect Us Tips for Email & Text Messages | Reconnect Us emailtips",
+        "answer": "1. From the homepage, open Useful Information, then select Tips for Email & Text Messages | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Tips for Email & Text Messages | Reconnect Us",
+          "Tips for Email & Text Messages | Reconnect Us",
+          "emailtips"
+        ],
+        "starter": true,
+        "path": "useful/emailtips.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Guide to Accessing a Gmail Account | Reconnect Us",
+        "keywords": "Guide to Accessing a Gmail Account | Reconnect Us Guide to Accessing a Gmail Account | Reconnect Us gmail",
+        "answer": "1. From the homepage, open Useful Information, then select Guide to Accessing a Gmail Account | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Guide to Accessing a Gmail Account | Reconnect Us",
+          "Guide to Accessing a Gmail Account | Reconnect Us",
+          "gmail"
+        ],
+        "starter": true,
+        "path": "useful/gmail.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Guide to Accessing GOV.UK | Reconnect Us",
+        "keywords": "Guide to Accessing GOV.UK | Reconnect Us Guide to Accessing GOV.UK | Reconnect Us govuk",
+        "answer": "1. From the homepage, open Useful Information, then select Guide to Accessing GOV.UK | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Guide to Accessing GOV.UK | Reconnect Us",
+          "Guide to Accessing GOV.UK | Reconnect Us",
+          "govuk"
+        ],
+        "starter": true,
+        "path": "useful/govuk.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Guide to Kent Homechoice | Reconnect Us",
+        "keywords": "Guide to Kent Homechoice | Reconnect Us Guide to Kent Homechoice | Reconnect Us homechoice",
+        "answer": "1. From the homepage, open Useful Information, then select Guide to Kent Homechoice | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Guide to Kent Homechoice | Reconnect Us",
+          "Guide to Kent Homechoice | Reconnect Us",
+          "homechoice"
+        ],
+        "starter": true,
+        "path": "useful/homechoice.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Guide to Using Indeed | Reconnect Us",
+        "keywords": "Guide to Using Indeed | Reconnect Us Guide to Using Indeed | Reconnect Us indeed",
+        "answer": "1. From the homepage, open Useful Information, then select Guide to Using Indeed | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Guide to Using Indeed | Reconnect Us",
+          "Guide to Using Indeed | Reconnect Us",
+          "indeed"
+        ],
+        "starter": true,
+        "path": "useful/indeed.html"
+      },
+      {
+        "tile": "useful",
+        "program": "RECONNECT-US | Simple iPhone Settings Guide",
+        "keywords": "RECONNECT-US | Simple iPhone Settings Guide Simple iPhone Settings Guide iphone settings walkthrough reconnect us",
+        "answer": "1. From the homepage, open Useful Information, then select RECONNECT-US | Simple iPhone Settings Guide.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US | Simple iPhone Settings Guide",
+          "Simple iPhone Settings Guide",
+          "iphone settings walkthrough reconnect us"
+        ],
+        "starter": true,
+        "path": "useful/iphone-settings-walkthrough-reconnect-us.html"
+      },
+      {
+        "tile": "useful",
+        "program": "RECONNECT-US Mobile Phone Setup Guide",
+        "keywords": "RECONNECT-US Mobile Phone Setup Guide Mobile Phone Setup Guide mobilesetup",
+        "answer": "1. From the homepage, open Useful Information, then select RECONNECT-US Mobile Phone Setup Guide.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US Mobile Phone Setup Guide",
+          "Mobile Phone Setup Guide",
+          "mobilesetup"
+        ],
+        "starter": true,
+        "path": "useful/mobilesetup.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Guide to Accessing the NHS App | Reconnect Us",
+        "keywords": "Guide to Accessing the NHS App | Reconnect Us Guide to Accessing the NHS App | Reconnect Us nhs",
+        "answer": "1. From the homepage, open Useful Information, then select Guide to Accessing the NHS App | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Guide to Accessing the NHS App | Reconnect Us",
+          "Guide to Accessing the NHS App | Reconnect Us",
+          "nhs"
+        ],
+        "starter": true,
+        "path": "useful/nhs.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Guide to Accessing an Outlook Account | Reconnect Us",
+        "keywords": "Guide to Accessing an Outlook Account | Reconnect Us Guide to Accessing an Outlook Account | Reconnect Us outlook",
+        "answer": "1. From the homepage, open Useful Information, then select Guide to Accessing an Outlook Account | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Guide to Accessing an Outlook Account | Reconnect Us",
+          "Guide to Accessing an Outlook Account | Reconnect Us",
+          "outlook"
+        ],
+        "starter": true,
+        "path": "useful/outlook.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Understanding Phishing | Reconnect Us",
+        "keywords": "Understanding Phishing | Reconnect Us Understanding Phishing | Reconnect Us phishing",
+        "answer": "1. From the homepage, open Useful Information, then select Understanding Phishing | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Understanding Phishing | Reconnect Us",
+          "Understanding Phishing | Reconnect Us",
+          "phishing"
+        ],
+        "starter": true,
+        "path": "useful/phishing.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Reconnect Us - Referral Form Guidance",
+        "keywords": "Reconnect Us - Referral Form Guidance Reconnect Us - Referral Form Guidance referral",
+        "answer": "1. From the homepage, open Useful Information, then select Reconnect Us - Referral Form Guidance.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Reconnect Us - Referral Form Guidance",
+          "Reconnect Us - Referral Form Guidance",
+          "referral"
+        ],
+        "starter": true,
+        "path": "useful/referral.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Spotting Social Media Scammers | Reconnect Us",
+        "keywords": "Spotting Social Media Scammers | Reconnect Us Spotting Social Media Scammers | Reconnect Us scam",
+        "answer": "1. From the homepage, open Useful Information, then select Spotting Social Media Scammers | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Spotting Social Media Scammers | Reconnect Us",
+          "Spotting Social Media Scammers | Reconnect Us",
+          "scam"
+        ],
+        "starter": true,
+        "path": "useful/scam.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Reconnect Us - Learner Sign-Up Guidance",
+        "keywords": "Reconnect Us - Learner Sign-Up Guidance Reconnect Us - Learner Sign-Up Guidance signup",
+        "answer": "1. From the homepage, open Useful Information, then select Reconnect Us - Learner Sign-Up Guidance.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Reconnect Us - Learner Sign-Up Guidance",
+          "Reconnect Us - Learner Sign-Up Guidance",
+          "signup"
+        ],
+        "starter": true,
+        "path": "useful/signup.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Stay Safe Online | Reconnect Us",
+        "keywords": "Stay Safe Online | Reconnect Us Stay Safe Online | Reconnect Us staysafe",
+        "answer": "1. From the homepage, open Useful Information, then select Stay Safe Online | Reconnect Us.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Stay Safe Online | Reconnect Us",
+          "Stay Safe Online | Reconnect Us",
+          "staysafe"
+        ],
+        "starter": true,
+        "path": "useful/staysafe.html"
+      },
+      {
+        "tile": "useful",
+        "program": "Reconnect Us - Volunteer Application Guidance",
+        "keywords": "Reconnect Us - Volunteer Application Guidance Reconnect Us - Volunteer Application Guidance volunteer",
+        "answer": "1. From the homepage, open Useful Information, then select Reconnect Us - Volunteer Application Guidance.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Reconnect Us - Volunteer Application Guidance",
+          "Reconnect Us - Volunteer Application Guidance",
+          "volunteer"
+        ],
+        "starter": true,
+        "path": "useful/volunteer.html"
+      }
+    ]
+  },
+  "simulators": {
+    "topic": {
+      "id": "simulators",
+      "name": "Simulators",
+      "description": "Training simulators and mock apps for safe step-by-step practice.",
+      "programs": [
+        {
+          "name": "Citizens Advice – Mock Training App (RECONNECT-US)",
+          "description": "",
+          "path": "simulators/citizens.html"
+        },
+        {
+          "name": "RECONNECT-US GOV.UK Training Simulator",
+          "description": "",
+          "path": "simulators/govuk.html"
+        },
+        {
+          "name": "RECONNECT-US NHS TRAINING SIMULATOR v7",
+          "description": "",
+          "path": "simulators/nhs.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "simulators",
+        "program": "Citizens Advice – Mock Training App (RECONNECT-US)",
+        "keywords": "Citizens Advice – Mock Training App (RECONNECT-US) Citizens Advice – Mock Training App () citizens",
+        "answer": "1. From the homepage, open Simulators, then select Citizens Advice – Mock Training App (RECONNECT-US).\n2. Choose a practice topic.\n3. Follow the simulated screens and answer the questions shown.\n4. Use practice details rather than real personal information.",
+        "aliases": [
+          "Citizens Advice – Mock Training App (RECONNECT-US)",
+          "Citizens Advice – Mock Training App ()",
+          "citizens"
+        ],
+        "starter": true,
+        "path": "simulators/citizens.html"
+      },
+      {
+        "tile": "simulators",
+        "program": "RECONNECT-US GOV.UK Training Simulator",
+        "keywords": "RECONNECT-US GOV.UK Training Simulator GOV.UK Training Simulator govuk",
+        "answer": "1. From the homepage, open Simulators, then select RECONNECT-US GOV.UK Training Simulator.\n2. Choose a practice topic.\n3. Follow the simulated screens and answer the questions shown.\n4. Use practice details rather than real personal information.",
+        "aliases": [
+          "RECONNECT-US GOV.UK Training Simulator",
+          "GOV.UK Training Simulator",
+          "govuk"
+        ],
+        "starter": true,
+        "path": "simulators/govuk.html"
+      },
+      {
+        "tile": "simulators",
+        "program": "RECONNECT-US NHS TRAINING SIMULATOR v7",
+        "keywords": "RECONNECT-US NHS TRAINING SIMULATOR v7 NHS TRAINING SIMULATOR v7 nhs",
+        "answer": "1. From the homepage, open Simulators, then select RECONNECT-US NHS TRAINING SIMULATOR v7.\n2. Choose a practice topic.\n3. Follow the simulated screens and answer the questions shown.\n4. Use practice details rather than real personal information.",
+        "aliases": [
+          "RECONNECT-US NHS TRAINING SIMULATOR v7",
+          "NHS TRAINING SIMULATOR v7",
+          "nhs"
+        ],
+        "starter": true,
+        "path": "simulators/nhs.html"
+      }
+    ]
+  },
+  "skillbuilders": {
+    "topic": {
+      "id": "skillbuilders",
+      "name": "Skill Builders",
+      "description": "Apps designed to build confidence, routine and practical digital skills.",
+      "programs": [
+        {
+          "name": "RECONNECT-US | AI Skills Builder | TrainerReady Pro",
+          "description": "",
+          "path": "skillbuilders/ai.html"
+        },
+        {
+          "name": "RECONNECT-US QR Code Maker Pro",
+          "description": "",
+          "path": "skillbuilders/qr.html"
+        },
+        {
+          "name": "RECONNECT-US | AI Skills Builder | TrainerReady Pro",
+          "description": "",
+          "path": "skillbuilders/RECONNECT-US-AI-Skills-Builder-Revised.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "skillbuilders",
+        "program": "RECONNECT-US | AI Skills Builder | TrainerReady Pro",
+        "keywords": "RECONNECT-US | AI Skills Builder | TrainerReady Pro AI Skills Builder ai",
+        "answer": "1. From the homepage, open Skill Builders, then select RECONNECT-US | AI Skills Builder | TrainerReady Pro.\n2. Select Start.\n3. Choose an available AI learning section or practice activity.\n4. Follow the example and try the exercise.",
+        "aliases": [
+          "RECONNECT-US | AI Skills Builder | TrainerReady Pro",
+          "AI Skills Builder",
+          "ai"
+        ],
+        "starter": true,
+        "path": "skillbuilders/ai.html"
+      },
+      {
+        "tile": "skillbuilders",
+        "program": "RECONNECT-US QR Code Maker Pro",
+        "keywords": "RECONNECT-US QR Code Maker Pro QR Code Maker Pro qr qr code maker qr code",
+        "answer": "1. From the homepage, open Skill Builders, then select RECONNECT-US QR Code Maker Pro.\n2. Enter the content for your QR code.\n3. Select Generate QR code.\n4. Check the preview and select Save to QR library if needed.",
+        "aliases": [
+          "RECONNECT-US QR Code Maker Pro",
+          "QR Code Maker Pro",
+          "qr",
+          "qr code maker",
+          "qr code"
+        ],
+        "starter": true,
+        "path": "skillbuilders/qr.html"
+      },
+      {
+        "tile": "skillbuilders",
+        "program": "RECONNECT-US | AI Skills Builder | TrainerReady Pro",
+        "keywords": "RECONNECT-US | AI Skills Builder | TrainerReady Pro AI Skills Builder RECONNECT US AI Skills Builder Revised",
+        "answer": "1. From the homepage, open Skill Builders, then select RECONNECT-US | AI Skills Builder | TrainerReady Pro.\n2. Select Start.\n3. Choose an available AI learning section or practice activity.\n4. Follow the example and try the exercise.",
+        "aliases": [
+          "RECONNECT-US | AI Skills Builder | TrainerReady Pro",
+          "AI Skills Builder",
+          "RECONNECT US AI Skills Builder Revised"
+        ],
+        "starter": true,
+        "path": "skillbuilders/RECONNECT-US-AI-Skills-Builder-Revised.html"
+      }
+    ]
+  },
+  "esol": {
+    "topic": {
+      "id": "esol",
+      "name": "ESOL Learning",
+      "description": "ESOL levels and language learning programmes for learners.",
+      "programs": [
+        {
+          "name": "ESOL English – Entry Level 3",
+          "description": "",
+          "path": "esol/entry-level-3.html"
+        },
+        {
+          "name": "ESOL English Skills - RECONNECT-US",
+          "description": "",
+          "path": "esol/level1.html"
+        },
+        {
+          "name": "RECONNECT-US ESOL English Level 10",
+          "description": "",
+          "path": "esol/level10.html"
+        },
+        {
+          "name": "ESOL English Level 2 Skills - RECONNECT-US",
+          "description": "",
+          "path": "esol/level2.html"
+        },
+        {
+          "name": "ESOL English Level 3 Skills - RECONNECT-US",
+          "description": "",
+          "path": "esol/level3.html"
+        },
+        {
+          "name": "RECONNECT-US ESOL English Level 4",
+          "description": "",
+          "path": "esol/level4.html"
+        },
+        {
+          "name": "RECONNECT-US ESOL English Level 5",
+          "description": "",
+          "path": "esol/level5.html"
+        },
+        {
+          "name": "RECONNECT-US ESOL English Level 6",
+          "description": "",
+          "path": "esol/level6.html"
+        },
+        {
+          "name": "RECONNECT-US ESOL English Level 7",
+          "description": "",
+          "path": "esol/level7.html"
+        },
+        {
+          "name": "RECONNECT-US ESOL English Level 8",
+          "description": "",
+          "path": "esol/level8.html"
+        },
+        {
+          "name": "RECONNECT-US ESOL English Level 9",
+          "description": "",
+          "path": "esol/level9.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "esol",
+        "program": "ESOL English – Entry Level 3",
+        "keywords": "ESOL English – Entry Level 3 ESOL English – Entry Level 3 entry level 3",
+        "answer": "1. From the homepage, open ESOL Learning, then select ESOL English – Entry Level 3.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "ESOL English – Entry Level 3",
+          "ESOL English – Entry Level 3",
+          "entry level 3"
+        ],
+        "starter": true,
+        "path": "esol/entry-level-3.html"
+      },
+      {
+        "tile": "esol",
+        "program": "ESOL English Skills - RECONNECT-US",
+        "keywords": "ESOL English Skills - RECONNECT-US ESOL English Skills level1 esol level 1",
+        "answer": "1. From the homepage, open ESOL Learning, then select ESOL English Skills - RECONNECT-US.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "ESOL English Skills - RECONNECT-US",
+          "ESOL English Skills",
+          "level1",
+          "esol level 1"
+        ],
+        "starter": true,
+        "path": "esol/level1.html"
+      },
+      {
+        "tile": "esol",
+        "program": "RECONNECT-US ESOL English Level 10",
+        "keywords": "RECONNECT-US ESOL English Level 10 ESOL English Level 10 level10 esol level 10",
+        "answer": "1. From the homepage, open ESOL Learning, then select RECONNECT-US ESOL English Level 10.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "RECONNECT-US ESOL English Level 10",
+          "ESOL English Level 10",
+          "level10",
+          "esol level 10"
+        ],
+        "starter": true,
+        "path": "esol/level10.html"
+      },
+      {
+        "tile": "esol",
+        "program": "ESOL English Level 2 Skills - RECONNECT-US",
+        "keywords": "ESOL English Level 2 Skills - RECONNECT-US ESOL English Level 2 Skills level2 esol level 2",
+        "answer": "1. From the homepage, open ESOL Learning, then select ESOL English Level 2 Skills - RECONNECT-US.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "ESOL English Level 2 Skills - RECONNECT-US",
+          "ESOL English Level 2 Skills",
+          "level2",
+          "esol level 2"
+        ],
+        "starter": true,
+        "path": "esol/level2.html"
+      },
+      {
+        "tile": "esol",
+        "program": "ESOL English Level 3 Skills - RECONNECT-US",
+        "keywords": "ESOL English Level 3 Skills - RECONNECT-US ESOL English Level 3 Skills level3 esol level 3",
+        "answer": "1. From the homepage, open ESOL Learning, then select ESOL English Level 3 Skills - RECONNECT-US.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "ESOL English Level 3 Skills - RECONNECT-US",
+          "ESOL English Level 3 Skills",
+          "level3",
+          "esol level 3"
+        ],
+        "starter": true,
+        "path": "esol/level3.html"
+      },
+      {
+        "tile": "esol",
+        "program": "RECONNECT-US ESOL English Level 4",
+        "keywords": "RECONNECT-US ESOL English Level 4 ESOL English Level 4 level4 esol level 4",
+        "answer": "1. From the homepage, open ESOL Learning, then select RECONNECT-US ESOL English Level 4.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "RECONNECT-US ESOL English Level 4",
+          "ESOL English Level 4",
+          "level4",
+          "esol level 4"
+        ],
+        "starter": true,
+        "path": "esol/level4.html"
+      },
+      {
+        "tile": "esol",
+        "program": "RECONNECT-US ESOL English Level 5",
+        "keywords": "RECONNECT-US ESOL English Level 5 ESOL English Level 5 level5 esol level 5",
+        "answer": "1. From the homepage, open ESOL Learning, then select RECONNECT-US ESOL English Level 5.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "RECONNECT-US ESOL English Level 5",
+          "ESOL English Level 5",
+          "level5",
+          "esol level 5"
+        ],
+        "starter": true,
+        "path": "esol/level5.html"
+      },
+      {
+        "tile": "esol",
+        "program": "RECONNECT-US ESOL English Level 6",
+        "keywords": "RECONNECT-US ESOL English Level 6 ESOL English Level 6 level6 esol level 6",
+        "answer": "1. From the homepage, open ESOL Learning, then select RECONNECT-US ESOL English Level 6.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "RECONNECT-US ESOL English Level 6",
+          "ESOL English Level 6",
+          "level6",
+          "esol level 6"
+        ],
+        "starter": true,
+        "path": "esol/level6.html"
+      },
+      {
+        "tile": "esol",
+        "program": "RECONNECT-US ESOL English Level 7",
+        "keywords": "RECONNECT-US ESOL English Level 7 ESOL English Level 7 level7 esol level 7",
+        "answer": "1. From the homepage, open ESOL Learning, then select RECONNECT-US ESOL English Level 7.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "RECONNECT-US ESOL English Level 7",
+          "ESOL English Level 7",
+          "level7",
+          "esol level 7"
+        ],
+        "starter": true,
+        "path": "esol/level7.html"
+      },
+      {
+        "tile": "esol",
+        "program": "RECONNECT-US ESOL English Level 8",
+        "keywords": "RECONNECT-US ESOL English Level 8 ESOL English Level 8 level8 esol level 8",
+        "answer": "1. From the homepage, open ESOL Learning, then select RECONNECT-US ESOL English Level 8.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "RECONNECT-US ESOL English Level 8",
+          "ESOL English Level 8",
+          "level8",
+          "esol level 8"
+        ],
+        "starter": true,
+        "path": "esol/level8.html"
+      },
+      {
+        "tile": "esol",
+        "program": "RECONNECT-US ESOL English Level 9",
+        "keywords": "RECONNECT-US ESOL English Level 9 ESOL English Level 9 level9 esol level 9",
+        "answer": "1. From the homepage, open ESOL Learning, then select RECONNECT-US ESOL English Level 9.\n2. Choose a learning activity such as vocabulary, grammar or reading.\n3. Read the instructions and complete the questions.\n4. Review the feedback and continue at your own pace.",
+        "aliases": [
+          "RECONNECT-US ESOL English Level 9",
+          "ESOL English Level 9",
+          "level9",
+          "esol level 9"
+        ],
+        "starter": true,
+        "path": "esol/level9.html"
+      },
+      {
+        "tile": "esol",
+        "program": "ESOL",
+        "keywords": "learn english vocabulary speaking",
+        "answer": "Choose a suitable language level. Practise vocabulary and everyday phrases, repeat examples and review your answers."
+      }
+    ]
+  },
+  "functional-skills": {
+    "topic": {
+      "id": "functional-skills",
+      "name": "Functional Skills",
+      "description": "Entry Level 3, Level 1 and Level 2 English and Maths preparation.",
+      "programs": [],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "functional-skills",
+        "program": "Functional Skills",
+        "keywords": "Functional Skills Functional Skills functional skills",
+        "answer": "1. From the homepage, open Functional Skills.\n2. Select Choose Course.\n3. Pick your level and subject.\n4. Open the lessons or practice section and follow the exercises.",
+        "aliases": [
+          "Functional Skills",
+          "Functional Skills",
+          "functional skills"
+        ],
+        "starter": true,
+        "path": "functional-skills/index.html"
+      }
+    ]
+  },
+  "entry-level-3-english": {
+    "topic": {
+      "id": "entry-level-3-english",
+      "name": "Functional Skills",
+      "description": "",
+      "programs": [
+        {
+          "name": "RECONNECT-US Entry Level 3 English",
+          "description": "",
+          "path": "functional-skills/entry-level-3-english/index.html"
+        }
+      ]
+    },
+    "entries": [
+      {
+        "tile": "entry-level-3-english",
+        "program": "RECONNECT-US Entry Level 3 English",
+        "keywords": "RECONNECT-US Entry Level 3 English Entry Level 3 English entry level 3 english",
+        "answer": "1. From the homepage, open Functional Skills, then select RECONNECT-US Entry Level 3 English.\n2. Open Choose Section.\n3. Select a lesson or practice activity for your level.\n4. Work through the questions and review the feedback.",
+        "aliases": [
+          "RECONNECT-US Entry Level 3 English",
+          "Entry Level 3 English",
+          "entry level 3 english"
+        ],
+        "starter": true,
+        "path": "functional-skills/entry-level-3-english/index.html"
+      }
+    ]
+  },
+  "entry-level-3-maths": {
+    "topic": {
+      "id": "entry-level-3-maths",
+      "name": "Functional Skills",
+      "description": "",
+      "programs": [
+        {
+          "name": "RECONNECT-US Entry Level 3 Maths",
+          "description": "",
+          "path": "functional-skills/entry-level-3-maths/index.html"
+        }
+      ]
+    },
+    "entries": [
+      {
+        "tile": "entry-level-3-maths",
+        "program": "RECONNECT-US Entry Level 3 Maths",
+        "keywords": "RECONNECT-US Entry Level 3 Maths Entry Level 3 Maths entry level 3 maths",
+        "answer": "1. From the homepage, open Functional Skills, then select RECONNECT-US Entry Level 3 Maths.\n2. Open Choose Section.\n3. Select a lesson or practice activity for your level.\n4. Work through the questions and review the feedback.",
+        "aliases": [
+          "RECONNECT-US Entry Level 3 Maths",
+          "Entry Level 3 Maths",
+          "entry level 3 maths"
+        ],
+        "starter": true,
+        "path": "functional-skills/entry-level-3-maths/index.html"
+      }
+    ]
+  },
+  "level-1-english-maths": {
+    "topic": {
+      "id": "level-1-english-maths",
+      "name": "Functional Skills",
+      "description": "",
+      "programs": [
+        {
+          "name": "RECONNECT-US Level 1 English & Maths",
+          "description": "",
+          "path": "functional-skills/level-1-english-maths/index.html"
+        }
+      ]
+    },
+    "entries": [
+      {
+        "tile": "level-1-english-maths",
+        "program": "RECONNECT-US Level 1 English & Maths",
+        "keywords": "RECONNECT-US Level 1 English & Maths Level 1 English & Maths level 1 english maths",
+        "answer": "1. From the homepage, open Functional Skills, then select RECONNECT-US Level 1 English & Maths.\n2. Open Choose Section.\n3. Select a lesson or practice activity for your level.\n4. Work through the questions and review the feedback.",
+        "aliases": [
+          "RECONNECT-US Level 1 English & Maths",
+          "Level 1 English & Maths",
+          "level 1 english maths"
+        ],
+        "starter": true,
+        "path": "functional-skills/level-1-english-maths/index.html"
+      }
+    ]
+  },
+  "level-2-english-maths": {
+    "topic": {
+      "id": "level-2-english-maths",
+      "name": "Functional Skills",
+      "description": "",
+      "programs": [
+        {
+          "name": "RECONNECT-US Level 2 English & Maths",
+          "description": "",
+          "path": "functional-skills/level-2-english-maths/index.html"
+        }
+      ]
+    },
+    "entries": [
+      {
+        "tile": "level-2-english-maths",
+        "program": "RECONNECT-US Level 2 English & Maths",
+        "keywords": "RECONNECT-US Level 2 English & Maths Level 2 English & Maths level 2 english maths",
+        "answer": "1. From the homepage, open Functional Skills, then select RECONNECT-US Level 2 English & Maths.\n2. Open Choose Section.\n3. Select a lesson or practice activity for your level.\n4. Work through the questions and review the feedback.",
+        "aliases": [
+          "RECONNECT-US Level 2 English & Maths",
+          "Level 2 English & Maths",
+          "level 2 english maths"
+        ],
+        "starter": true,
+        "path": "functional-skills/level-2-english-maths/index.html"
+      }
+    ]
+  },
+  "english": {
+    "topic": {
+      "id": "english",
+      "name": "English Learning",
+      "description": "General English learning programmes and practice activities.",
+      "programs": [
+        {
+          "name": "RECONNECT-US • English Easy — Cloud Save Build 1",
+          "description": "",
+          "path": "english/english-easy.html"
+        },
+        {
+          "name": "RECONNECT-US • English Harder — Cloud Save Build 1",
+          "description": "",
+          "path": "english/english-harder.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "english",
+        "program": "RECONNECT-US • English Easy — Cloud Save Build 1",
+        "keywords": "RECONNECT-US • English Easy — Cloud Save Build 1 English Easy english easy",
+        "answer": "1. From the homepage, open English Learning, then select RECONNECT-US • English Easy — Cloud Save Build 1.\n2. Choose English, Maths or Grammar.\n3. Select Start and complete the exercise.\n4. Use Check or Next where shown.",
+        "aliases": [
+          "RECONNECT-US • English Easy — Cloud Save Build 1",
+          "English Easy",
+          "english easy"
+        ],
+        "starter": true,
+        "path": "english/english-easy.html"
+      },
+      {
+        "tile": "english",
+        "program": "RECONNECT-US • English Harder — Cloud Save Build 1",
+        "keywords": "RECONNECT-US • English Harder — Cloud Save Build 1 English Harder english harder",
+        "answer": "1. From the homepage, open English Learning, then select RECONNECT-US • English Harder — Cloud Save Build 1.\n2. Choose English, Maths or Grammar.\n3. Select Start and complete the exercise.\n4. Use Check or Next where shown.",
+        "aliases": [
+          "RECONNECT-US • English Harder — Cloud Save Build 1",
+          "English Harder",
+          "english harder"
+        ],
+        "starter": true,
+        "path": "english/english-harder.html"
+      }
+    ]
+  },
+  "quiz": {
+    "topic": {
+      "id": "quiz",
+      "name": "Quiz",
+      "description": "Quizzes, knowledge checks and learner challenge activities.",
+      "programs": [
+        {
+          "name": "RECONNECT-US – Online Survival Game (Levels + Fullscreen)",
+          "description": "",
+          "path": "quiz/online-survival/index.html"
+        },
+        {
+          "name": "RECONNECT-US Scam Spotter Pro",
+          "description": "",
+          "path": "quiz/scam-spotter/index.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "quiz",
+        "program": "RECONNECT-US – Online Survival Game (Levels + Fullscreen)",
+        "keywords": "RECONNECT-US – Online Survival Game (Levels + Fullscreen) Online Survival Game (Levels + Fullscreen) online survival",
+        "answer": "1. From the homepage, open Quiz, then select RECONNECT-US – Online Survival Game (Levels + Fullscreen).\n2. Choose a difficulty.\n3. Read the scenario and select your answers.\n4. Select Check answers, then Next scenario.",
+        "aliases": [
+          "RECONNECT-US – Online Survival Game (Levels + Fullscreen)",
+          "Online Survival Game (Levels + Fullscreen)",
+          "online survival"
+        ],
+        "starter": true,
+        "path": "quiz/online-survival/index.html"
+      },
+      {
+        "tile": "quiz",
+        "program": "RECONNECT-US Scam Spotter Pro",
+        "keywords": "RECONNECT-US Scam Spotter Pro Scam Spotter Pro scam spotter",
+        "answer": "1. From the homepage, open Quiz, then select RECONNECT-US Scam Spotter Pro.\n2. Choose Easy, Normal or Hard.\n3. Read the scenario and decide whether it looks safe or suspicious.\n4. Review the feedback before continuing.",
+        "aliases": [
+          "RECONNECT-US Scam Spotter Pro",
+          "Scam Spotter Pro",
+          "scam spotter"
+        ],
+        "starter": true,
+        "path": "quiz/scam-spotter/index.html"
+      }
+    ]
+  },
+  "presentations": {
+    "topic": {
+      "id": "presentations",
+      "name": "Online Safety & Awareness",
+      "description": "Online safety learning, awareness modules and guidance.",
+      "programs": [
+        {
+          "name": "Devices & Software Security | RECONNECT-US",
+          "description": "",
+          "path": "presentations/devices-security.html"
+        },
+        {
+          "name": "Digital Footprint & Reputation | RECONNECT-US",
+          "description": "",
+          "path": "presentations/digital-footprint.html"
+        },
+        {
+          "name": "Exploitation & Sextortion | RECONNECT-US",
+          "description": "",
+          "path": "presentations/exploitation.html"
+        },
+        {
+          "name": "RECONNECT-US Guidance | RECONNECT-US",
+          "description": "",
+          "path": "presentations/guidance.html"
+        },
+        {
+          "name": "Legal Responsibilities | RECONNECT-US",
+          "description": "",
+          "path": "presentations/legal.html"
+        },
+        {
+          "name": "Misinformation & Fake News | RECONNECT-US",
+          "description": "",
+          "path": "presentations/misinformation.html"
+        },
+        {
+          "name": "Online Wellbeing | RECONNECT-US",
+          "description": "",
+          "path": "presentations/online-wellbeing.html"
+        },
+        {
+          "name": "Passwords & Authentication | RECONNECT-US",
+          "description": "",
+          "path": "presentations/passwords.html"
+        },
+        {
+          "name": "Privacy & Data Protection | RECONNECT-US",
+          "description": "",
+          "path": "presentations/privacy.html"
+        },
+        {
+          "name": "Safe Browsing | RECONNECT-US",
+          "description": "",
+          "path": "presentations/safe-browsing.html"
+        },
+        {
+          "name": "Scams & Phishing | RECONNECT-US",
+          "description": "",
+          "path": "presentations/scams.html"
+        },
+        {
+          "name": "Social Media Safety | RECONNECT-US",
+          "description": "",
+          "path": "presentations/social-media.html"
+        },
+        {
+          "name": "Volunteer Mandatory Training & Checks | RECONNECT-US",
+          "description": "",
+          "path": "presentations/volunteer-training.html"
+        }
+      ],
+      "guidance": "Learn to recognise phishing, deepfakes and misinformation. Check sources before sharing information."
+    },
+    "entries": [
+      {
+        "tile": "presentations",
+        "program": "Devices & Software Security | RECONNECT-US",
+        "keywords": "Devices & Software Security | RECONNECT-US Devices & Software Security devices security",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Devices & Software Security | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Devices & Software Security | RECONNECT-US",
+          "Devices & Software Security",
+          "devices security"
+        ],
+        "starter": true,
+        "path": "presentations/devices-security.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Digital Footprint & Reputation | RECONNECT-US",
+        "keywords": "Digital Footprint & Reputation | RECONNECT-US Digital Footprint & Reputation digital footprint",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Digital Footprint & Reputation | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Digital Footprint & Reputation | RECONNECT-US",
+          "Digital Footprint & Reputation",
+          "digital footprint"
+        ],
+        "starter": true,
+        "path": "presentations/digital-footprint.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Exploitation & Sextortion | RECONNECT-US",
+        "keywords": "Exploitation & Sextortion | RECONNECT-US Exploitation & Sextortion exploitation",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Exploitation & Sextortion | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Exploitation & Sextortion | RECONNECT-US",
+          "Exploitation & Sextortion",
+          "exploitation"
+        ],
+        "starter": true,
+        "path": "presentations/exploitation.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "RECONNECT-US Guidance | RECONNECT-US",
+        "keywords": "RECONNECT-US Guidance | RECONNECT-US Guidance guidance",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select RECONNECT-US Guidance | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "RECONNECT-US Guidance | RECONNECT-US",
+          "Guidance",
+          "guidance"
+        ],
+        "starter": true,
+        "path": "presentations/guidance.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Legal Responsibilities | RECONNECT-US",
+        "keywords": "Legal Responsibilities | RECONNECT-US Legal Responsibilities legal",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Legal Responsibilities | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Legal Responsibilities | RECONNECT-US",
+          "Legal Responsibilities",
+          "legal"
+        ],
+        "starter": true,
+        "path": "presentations/legal.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Misinformation & Fake News | RECONNECT-US",
+        "keywords": "Misinformation & Fake News | RECONNECT-US Misinformation & Fake News misinformation",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Misinformation & Fake News | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Misinformation & Fake News | RECONNECT-US",
+          "Misinformation & Fake News",
+          "misinformation"
+        ],
+        "starter": true,
+        "path": "presentations/misinformation.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Online Wellbeing | RECONNECT-US",
+        "keywords": "Online Wellbeing | RECONNECT-US Online Wellbeing online wellbeing",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Online Wellbeing | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Online Wellbeing | RECONNECT-US",
+          "Online Wellbeing",
+          "online wellbeing"
+        ],
+        "starter": true,
+        "path": "presentations/online-wellbeing.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Passwords & Authentication | RECONNECT-US",
+        "keywords": "Passwords & Authentication | RECONNECT-US Passwords & Authentication passwords",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Passwords & Authentication | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Passwords & Authentication | RECONNECT-US",
+          "Passwords & Authentication",
+          "passwords"
+        ],
+        "starter": true,
+        "path": "presentations/passwords.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Privacy & Data Protection | RECONNECT-US",
+        "keywords": "Privacy & Data Protection | RECONNECT-US Privacy & Data Protection privacy",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Privacy & Data Protection | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Privacy & Data Protection | RECONNECT-US",
+          "Privacy & Data Protection",
+          "privacy"
+        ],
+        "starter": true,
+        "path": "presentations/privacy.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Safe Browsing | RECONNECT-US",
+        "keywords": "Safe Browsing | RECONNECT-US Safe Browsing safe browsing",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Safe Browsing | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Safe Browsing | RECONNECT-US",
+          "Safe Browsing",
+          "safe browsing"
+        ],
+        "starter": true,
+        "path": "presentations/safe-browsing.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Scams & Phishing | RECONNECT-US",
+        "keywords": "Scams & Phishing | RECONNECT-US Scams & Phishing scams",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Scams & Phishing | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Scams & Phishing | RECONNECT-US",
+          "Scams & Phishing",
+          "scams"
+        ],
+        "starter": true,
+        "path": "presentations/scams.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Social Media Safety | RECONNECT-US",
+        "keywords": "Social Media Safety | RECONNECT-US Social Media Safety social media",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Social Media Safety | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Social Media Safety | RECONNECT-US",
+          "Social Media Safety",
+          "social media"
+        ],
+        "starter": true,
+        "path": "presentations/social-media.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Volunteer Mandatory Training & Checks | RECONNECT-US",
+        "keywords": "Volunteer Mandatory Training & Checks | RECONNECT-US Volunteer Mandatory Training & Checks volunteer training",
+        "answer": "1. From the homepage, open Online Safety & Awareness, then select Volunteer Mandatory Training & Checks | RECONNECT-US.\n2. Read the first slide.\n3. Select Next to move through the presentation.\n4. Use Back to revisit a slide.",
+        "aliases": [
+          "Volunteer Mandatory Training & Checks | RECONNECT-US",
+          "Volunteer Mandatory Training & Checks",
+          "volunteer training"
+        ],
+        "starter": true,
+        "path": "presentations/volunteer-training.html"
+      },
+      {
+        "tile": "presentations",
+        "program": "Online Safety",
+        "keywords": "recognise phishing scam email suspicious link",
+        "answer": "Check the sender address, unexpected urgency and requests for passwords or money. Do not click the link. Open the organisation’s known website independently and report suspicious messages."
+      }
+    ]
+  },
+  "scam-sites": {
+    "topic": {
+      "id": "scam-sites",
+      "name": "Scam Sites",
+      "description": "Compare fictional websites and practise spotting signs of a scam.",
+      "programs": [
+        {
+          "name": "DrivePoint Licensing — Version A | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/drivepoint-licensing-a.html"
+        },
+        {
+          "name": "DrivePoint Licensing — Version B | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/drivepoint-licensing-b.html"
+        },
+        {
+          "name": "GreenVale Energy — Version A | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/greenvale-energy-a.html"
+        },
+        {
+          "name": "GreenVale Energy — Version B | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/greenvale-energy-b.html"
+        },
+        {
+          "name": "Northbridge Community Bank — Version A | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/northbridge-a.html"
+        },
+        {
+          "name": "Northbridge Community Bank — Version B | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/northbridge-b.html"
+        },
+        {
+          "name": "Oakfield Revenue Service — Version A | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/oakfield-revenue-a.html"
+        },
+        {
+          "name": "Oakfield Revenue Service — Version B | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/oakfield-revenue-b.html"
+        },
+        {
+          "name": "Public Support & Benefits Service — Version A | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/public-support-a.html"
+        },
+        {
+          "name": "Public Support & Benefits Service — Version B | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/public-support-b.html"
+        },
+        {
+          "name": "SiteBloom — Version A | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/sitebloom-a.html"
+        },
+        {
+          "name": "SiteBloom — Version B | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/sitebloom-b.html"
+        },
+        {
+          "name": "SwiftOak Parcels — Version A | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/swiftoak-a.html"
+        },
+        {
+          "name": "SwiftOak Parcels — Version B | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/swiftoak-b.html"
+        },
+        {
+          "name": "Willow & Oak Homeware — Version A | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/willow-oak-a.html"
+        },
+        {
+          "name": "Willow & Oak Homeware — Version B | RECONNECT-US",
+          "description": "",
+          "path": "scam-sites/willow-oak-b.html"
+        }
+      ],
+      "guidance": "Compare fictional genuine-style and cloned websites; look for suspicious addresses and requests for personal information."
+    },
+    "entries": [
+      {
+        "tile": "scam-sites",
+        "program": "DrivePoint Licensing — Version A | RECONNECT-US",
+        "keywords": "DrivePoint Licensing — Version A | RECONNECT-US DrivePoint Licensing — Version A drivepoint licensing a",
+        "answer": "1. From the homepage, open Scam Sites, then select DrivePoint Licensing — Version A | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "DrivePoint Licensing — Version A | RECONNECT-US",
+          "DrivePoint Licensing — Version A",
+          "drivepoint licensing a"
+        ],
+        "starter": true,
+        "path": "scam-sites/drivepoint-licensing-a.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "DrivePoint Licensing — Version B | RECONNECT-US",
+        "keywords": "DrivePoint Licensing — Version B | RECONNECT-US DrivePoint Licensing — Version B drivepoint licensing b",
+        "answer": "1. From the homepage, open Scam Sites, then select DrivePoint Licensing — Version B | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "DrivePoint Licensing — Version B | RECONNECT-US",
+          "DrivePoint Licensing — Version B",
+          "drivepoint licensing b"
+        ],
+        "starter": true,
+        "path": "scam-sites/drivepoint-licensing-b.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "GreenVale Energy — Version A | RECONNECT-US",
+        "keywords": "GreenVale Energy — Version A | RECONNECT-US GreenVale Energy — Version A greenvale energy a",
+        "answer": "1. From the homepage, open Scam Sites, then select GreenVale Energy — Version A | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "GreenVale Energy — Version A | RECONNECT-US",
+          "GreenVale Energy — Version A",
+          "greenvale energy a"
+        ],
+        "starter": true,
+        "path": "scam-sites/greenvale-energy-a.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "GreenVale Energy — Version B | RECONNECT-US",
+        "keywords": "GreenVale Energy — Version B | RECONNECT-US GreenVale Energy — Version B greenvale energy b",
+        "answer": "1. From the homepage, open Scam Sites, then select GreenVale Energy — Version B | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "GreenVale Energy — Version B | RECONNECT-US",
+          "GreenVale Energy — Version B",
+          "greenvale energy b"
+        ],
+        "starter": true,
+        "path": "scam-sites/greenvale-energy-b.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "Northbridge Community Bank — Version A | RECONNECT-US",
+        "keywords": "Northbridge Community Bank — Version A | RECONNECT-US Northbridge Community Bank — Version A northbridge a",
+        "answer": "1. From the homepage, open Scam Sites, then select Northbridge Community Bank — Version A | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "Northbridge Community Bank — Version A | RECONNECT-US",
+          "Northbridge Community Bank — Version A",
+          "northbridge a"
+        ],
+        "starter": true,
+        "path": "scam-sites/northbridge-a.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "Northbridge Community Bank — Version B | RECONNECT-US",
+        "keywords": "Northbridge Community Bank — Version B | RECONNECT-US Northbridge Community Bank — Version B northbridge b",
+        "answer": "1. From the homepage, open Scam Sites, then select Northbridge Community Bank — Version B | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "Northbridge Community Bank — Version B | RECONNECT-US",
+          "Northbridge Community Bank — Version B",
+          "northbridge b"
+        ],
+        "starter": true,
+        "path": "scam-sites/northbridge-b.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "Oakfield Revenue Service — Version A | RECONNECT-US",
+        "keywords": "Oakfield Revenue Service — Version A | RECONNECT-US Oakfield Revenue Service — Version A oakfield revenue a",
+        "answer": "1. From the homepage, open Scam Sites, then select Oakfield Revenue Service — Version A | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "Oakfield Revenue Service — Version A | RECONNECT-US",
+          "Oakfield Revenue Service — Version A",
+          "oakfield revenue a"
+        ],
+        "starter": true,
+        "path": "scam-sites/oakfield-revenue-a.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "Oakfield Revenue Service — Version B | RECONNECT-US",
+        "keywords": "Oakfield Revenue Service — Version B | RECONNECT-US Oakfield Revenue Service — Version B oakfield revenue b",
+        "answer": "1. From the homepage, open Scam Sites, then select Oakfield Revenue Service — Version B | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "Oakfield Revenue Service — Version B | RECONNECT-US",
+          "Oakfield Revenue Service — Version B",
+          "oakfield revenue b"
+        ],
+        "starter": true,
+        "path": "scam-sites/oakfield-revenue-b.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "Public Support & Benefits Service — Version A | RECONNECT-US",
+        "keywords": "Public Support & Benefits Service — Version A | RECONNECT-US Public Support & Benefits Service — Version A public support a",
+        "answer": "1. From the homepage, open Scam Sites, then select Public Support & Benefits Service — Version A | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "Public Support & Benefits Service — Version A | RECONNECT-US",
+          "Public Support & Benefits Service — Version A",
+          "public support a"
+        ],
+        "starter": true,
+        "path": "scam-sites/public-support-a.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "Public Support & Benefits Service — Version B | RECONNECT-US",
+        "keywords": "Public Support & Benefits Service — Version B | RECONNECT-US Public Support & Benefits Service — Version B public support b",
+        "answer": "1. From the homepage, open Scam Sites, then select Public Support & Benefits Service — Version B | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "Public Support & Benefits Service — Version B | RECONNECT-US",
+          "Public Support & Benefits Service — Version B",
+          "public support b"
+        ],
+        "starter": true,
+        "path": "scam-sites/public-support-b.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "SiteBloom — Version A | RECONNECT-US",
+        "keywords": "SiteBloom — Version A | RECONNECT-US SiteBloom — Version A sitebloom a",
+        "answer": "1. From the homepage, open Scam Sites, then select SiteBloom — Version A | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "SiteBloom — Version A | RECONNECT-US",
+          "SiteBloom — Version A",
+          "sitebloom a"
+        ],
+        "starter": true,
+        "path": "scam-sites/sitebloom-a.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "SiteBloom — Version B | RECONNECT-US",
+        "keywords": "SiteBloom — Version B | RECONNECT-US SiteBloom — Version B sitebloom b",
+        "answer": "1. From the homepage, open Scam Sites, then select SiteBloom — Version B | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "SiteBloom — Version B | RECONNECT-US",
+          "SiteBloom — Version B",
+          "sitebloom b"
+        ],
+        "starter": true,
+        "path": "scam-sites/sitebloom-b.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "SwiftOak Parcels — Version A | RECONNECT-US",
+        "keywords": "SwiftOak Parcels — Version A | RECONNECT-US SwiftOak Parcels — Version A swiftoak a",
+        "answer": "1. From the homepage, open Scam Sites, then select SwiftOak Parcels — Version A | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "SwiftOak Parcels — Version A | RECONNECT-US",
+          "SwiftOak Parcels — Version A",
+          "swiftoak a"
+        ],
+        "starter": true,
+        "path": "scam-sites/swiftoak-a.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "SwiftOak Parcels — Version B | RECONNECT-US",
+        "keywords": "SwiftOak Parcels — Version B | RECONNECT-US SwiftOak Parcels — Version B swiftoak b",
+        "answer": "1. From the homepage, open Scam Sites, then select SwiftOak Parcels — Version B | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "SwiftOak Parcels — Version B | RECONNECT-US",
+          "SwiftOak Parcels — Version B",
+          "swiftoak b"
+        ],
+        "starter": true,
+        "path": "scam-sites/swiftoak-b.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "Willow & Oak Homeware — Version A | RECONNECT-US",
+        "keywords": "Willow & Oak Homeware — Version A | RECONNECT-US Willow & Oak Homeware — Version A willow oak a",
+        "answer": "1. From the homepage, open Scam Sites, then select Willow & Oak Homeware — Version A | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "Willow & Oak Homeware — Version A | RECONNECT-US",
+          "Willow & Oak Homeware — Version A",
+          "willow oak a"
+        ],
+        "starter": true,
+        "path": "scam-sites/willow-oak-a.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "Willow & Oak Homeware — Version B | RECONNECT-US",
+        "keywords": "Willow & Oak Homeware — Version B | RECONNECT-US Willow & Oak Homeware — Version B willow oak b",
+        "answer": "1. From the homepage, open Scam Sites, then select Willow & Oak Homeware — Version B | RECONNECT-US.\n2. Read the fictional example and look for warning signs.\n3. Switch to the other version and compare the differences.\n4. Do not enter real personal details.",
+        "aliases": [
+          "Willow & Oak Homeware — Version B | RECONNECT-US",
+          "Willow & Oak Homeware — Version B",
+          "willow oak b"
+        ],
+        "starter": true,
+        "path": "scam-sites/willow-oak-b.html"
+      },
+      {
+        "tile": "scam-sites",
+        "program": "Scam Sites",
+        "keywords": "cloned fake genuine website compare",
+        "answer": "Open a fictional comparison exercise. Compare the addresses, wording, payment requests and contact details. Identify warning signs before revealing any answers. Never enter real personal details into practice sites."
+      }
+    ]
+  },
+  "publisher": {
+    "topic": {
+      "id": "publisher",
+      "name": "Publisher",
+      "description": "Create posters, leaflets, newsletters and business cards. Save publications to your account.",
+      "programs": [],
+      "guidance": "Practise layout, text, images and document design."
+    },
+    "entries": [
+      {
+        "tile": "publisher",
+        "program": "Publisher",
+        "keywords": "Publisher Publisher publisher",
+        "answer": "1. From the homepage, open Publisher.\n2. Open a publication or start with the current page.\n3. Add text or other items using the editing tools.\n4. Arrange them on the page and use Save to Cloud to keep your work.",
+        "aliases": [
+          "Publisher",
+          "Publisher",
+          "publisher"
+        ],
+        "starter": true,
+        "path": "publisher/index.html"
+      },
+      {
+        "tile": "publisher",
+        "program": "Publisher",
+        "keywords": "group pictures text word art symbols",
+        "answer": "Select the objects you want to combine. Use multi-select or drag a selection box around them. Choose Group if available. Move the group to check that all objects move together. Use Ungroup to edit separately. Exact controls depend on the installed version."
+      },
+      {
+        "tile": "publisher",
+        "program": "Publisher",
+        "keywords": "resize text box rotate picture",
+        "answer": "Select the object. Look for resize handles or rotation controls. Resize to fit the content and check print preview before printing."
+      }
+    ]
+  },
+  "tools": {
+    "topic": {
+      "id": "tools",
+      "name": "Tools",
+      "description": "Planning and budgeting tools that save from the shared hub login.",
+      "programs": [
+        {
+          "name": "RECONNECT-US Budgeting Demo",
+          "description": "",
+          "path": "tools/budgeting.html"
+        },
+        {
+          "name": "RECONNECT-US Website Idea Studio",
+          "description": "",
+          "path": "tools/website-idea-studio.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "tools",
+        "program": "RECONNECT-US Budgeting Demo",
+        "keywords": "RECONNECT-US Budgeting Demo Budgeting Demo budgeting",
+        "answer": "1. From the homepage, open Tools, then select RECONNECT-US Budgeting Demo.\n2. Enter practice income and spending, or choose an example.\n3. Select Calculate budget.\n4. Review the balance and adjust your figures if needed.",
+        "aliases": [
+          "RECONNECT-US Budgeting Demo",
+          "Budgeting Demo",
+          "budgeting"
+        ],
+        "starter": true,
+        "path": "tools/budgeting.html"
+      },
+      {
+        "tile": "tools",
+        "program": "RECONNECT-US Website Idea Studio",
+        "keywords": "RECONNECT-US Website Idea Studio Website Idea Studio website idea studio",
+        "answer": "1. From the homepage, open Tools, then select RECONNECT-US Website Idea Studio.\n2. Complete the website idea fields.\n3. Select Create Website Plan.\n4. Review the plan and use Download PDF if you want a copy.",
+        "aliases": [
+          "RECONNECT-US Website Idea Studio",
+          "Website Idea Studio",
+          "website idea studio"
+        ],
+        "starter": true,
+        "path": "tools/website-idea-studio.html"
+      }
+    ]
+  },
+  "health-help": {
+    "topic": {
+      "id": "health-help",
+      "name": "I Need Health Help",
+      "description": "Health guidance and signposting to help people choose a sensible next step.",
+      "programs": [],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "health-help",
+        "program": "I Need Health Help",
+        "keywords": "I Need Health Help I Need Health Help health help",
+        "answer": "1. From the homepage, open I Need Health Help.\n2. Select Start.\n3. Follow the questions using the available choices and Continue.\n4. Read the guidance; this is not a diagnosis.",
+        "aliases": [
+          "I Need Health Help",
+          "I Need Health Help",
+          "health help"
+        ],
+        "starter": true,
+        "path": "health-help/index.html"
+      },
+      {
+        "tile": "health-help",
+        "program": "Health Help",
+        "keywords": "medical urgent emergency",
+        "answer": "Use the section for information and signposting, not diagnosis. In the UK call 999 for emergencies or NHS 111 for urgent non-emergency advice."
+      }
+    ]
+  },
+  "job-search-hub": {
+    "topic": {
+      "id": "job-search-hub",
+      "name": "RECONNECT-US Job Search Hub",
+      "description": "Open the job search area with the job search program and CV builder together in one place.",
+      "programs": [
+        {
+          "name": "RECONNECT-US CV Builder Pro",
+          "description": "",
+          "path": "job-search-hub/cv-builder/index.html"
+        },
+        {
+          "name": "RECONNECT-US | DBS Checks Hub",
+          "description": "",
+          "path": "job-search-hub/dbs-checks.html"
+        },
+        {
+          "name": "RECONNECT-US | Free Courses Hub",
+          "description": "",
+          "path": "job-search-hub/free-courses.html"
+        },
+        {
+          "name": "RECONNECT-US Job Search Hub",
+          "description": "",
+          "path": "job-search-hub/job-search/index.html"
+        },
+        {
+          "name": "RECONNECT-US | Workplace Compliance Courses",
+          "description": "",
+          "path": "job-search-hub/workplace-compliance.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "job-search-hub",
+        "program": "RECONNECT-US CV Builder Pro",
+        "keywords": "RECONNECT-US CV Builder Pro CV Builder Pro cv builder",
+        "answer": "1. From the homepage, open RECONNECT-US Job Search Hub, then select RECONNECT-US CV Builder Pro.\n2. Enter your CV details.\n3. Use Add employment or Add education to include experience.\n4. Review your CV and use PDF or Save when ready.",
+        "aliases": [
+          "RECONNECT-US CV Builder Pro",
+          "CV Builder Pro",
+          "cv builder"
+        ],
+        "starter": true,
+        "path": "job-search-hub/cv-builder/index.html"
+      },
+      {
+        "tile": "job-search-hub",
+        "program": "RECONNECT-US | DBS Checks Hub",
+        "keywords": "RECONNECT-US | DBS Checks Hub DBS Checks Hub dbs checks",
+        "answer": "1. From the homepage, open RECONNECT-US Job Search Hub, then select RECONNECT-US | DBS Checks Hub.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US | DBS Checks Hub",
+          "DBS Checks Hub",
+          "dbs checks"
+        ],
+        "starter": true,
+        "path": "job-search-hub/dbs-checks.html"
+      },
+      {
+        "tile": "job-search-hub",
+        "program": "RECONNECT-US | Free Courses Hub",
+        "keywords": "RECONNECT-US | Free Courses Hub Free Courses Hub free courses",
+        "answer": "1. From the homepage, open RECONNECT-US Job Search Hub, then select RECONNECT-US | Free Courses Hub.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US | Free Courses Hub",
+          "Free Courses Hub",
+          "free courses"
+        ],
+        "starter": true,
+        "path": "job-search-hub/free-courses.html"
+      },
+      {
+        "tile": "job-search-hub",
+        "program": "RECONNECT-US Job Search Hub",
+        "keywords": "RECONNECT-US Job Search Hub Job Search Hub job search",
+        "answer": "1. From the homepage, open RECONNECT-US Job Search Hub, then select RECONNECT-US Job Search Hub.\n2. Enter your job preferences.\n3. Select Build my searches.\n4. Review the suggested searches and open a relevant job website.",
+        "aliases": [
+          "RECONNECT-US Job Search Hub",
+          "Job Search Hub",
+          "job search"
+        ],
+        "starter": true,
+        "path": "job-search-hub/job-search/index.html"
+      },
+      {
+        "tile": "job-search-hub",
+        "program": "RECONNECT-US | Workplace Compliance Courses",
+        "keywords": "RECONNECT-US | Workplace Compliance Courses Workplace Compliance Courses workplace compliance",
+        "answer": "1. From the homepage, open RECONNECT-US Job Search Hub, then select RECONNECT-US | Workplace Compliance Courses.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "RECONNECT-US | Workplace Compliance Courses",
+          "Workplace Compliance Courses",
+          "workplace compliance"
+        ],
+        "starter": true,
+        "path": "job-search-hub/workplace-compliance.html"
+      },
+      {
+        "tile": "job-search-hub",
+        "program": "Job Search",
+        "keywords": "search find job vacancies",
+        "answer": "Open the job search area. Enter a job title and location, narrow results using relevant filters and read the requirements. Check the employer independently before sharing personal information."
+      },
+      {
+        "tile": "job-search-hub",
+        "program": "CV Builder",
+        "keywords": "create write cv",
+        "answer": "Prepare contact details, skills, employment history and qualifications. Use the CV builder to organise them, review spelling and export or save if offered. Use fictional details during practice."
+      }
+    ]
+  },
+  "investigation-room": {
+    "topic": {
+      "id": "investigation-room",
+      "name": "Investigation Room",
+      "description": "StreetSafe Online investigations and digital escape room activities.",
+      "programs": [
+        {
+          "name": "RECONNECT-US Escape Room",
+          "description": "",
+          "path": "investigation-room/escape-room/index.html"
+        },
+        {
+          "name": "RECONNECT-US Street Safe Online",
+          "description": "",
+          "path": "investigation-room/streetsafe-online/index.html"
+        }
+      ],
+      "guidance": "Open this section from your assigned dashboard and choose an available activity. Read its instructions and practise at your own pace."
+    },
+    "entries": [
+      {
+        "tile": "investigation-room",
+        "program": "RECONNECT-US Escape Room",
+        "keywords": "RECONNECT-US Escape Room Escape Room escape room",
+        "answer": "1. From the homepage, open Investigation Room, then select RECONNECT-US Escape Room.\n2. Choose an available case or room.\n3. Read the clues and complete the challenge shown.\n4. Review the feedback before moving on.",
+        "aliases": [
+          "RECONNECT-US Escape Room",
+          "Escape Room",
+          "escape room"
+        ],
+        "starter": true,
+        "path": "investigation-room/escape-room/index.html"
+      },
+      {
+        "tile": "investigation-room",
+        "program": "RECONNECT-US Street Safe Online",
+        "keywords": "RECONNECT-US Street Safe Online Street Safe Online streetsafe online",
+        "answer": "1. From the homepage, open Investigation Room, then select RECONNECT-US Street Safe Online.\n2. Choose an available case or room.\n3. Read the clues and complete the challenge shown.\n4. Review the feedback before moving on.",
+        "aliases": [
+          "RECONNECT-US Street Safe Online",
+          "Street Safe Online",
+          "streetsafe online"
+        ],
+        "starter": true,
+        "path": "investigation-room/streetsafe-online/index.html"
+      }
+    ]
+  },
+  "communications": {
+    "topic": {
+      "id": "communications",
+      "name": "RECONNECT-US Messaging Service",
+      "description": "Secure announcements and private messages between learners, volunteers, managers and the RECONNECT-US Owner.",
+      "programs": [],
+      "guidance": "Use only for RECONNECT-US learning questions or attendance notifications."
+    },
+    "entries": [
+      {
+        "tile": "communications",
+        "program": "RECONNECT-US Messaging Service",
+        "keywords": "RECONNECT-US Messaging Service Messaging Service communications",
+        "answer": "1. From the homepage, open RECONNECT-US Messaging Service.\n2. Open Message Owner to contact RECONNECT-US about learning or attendance.\n3. Enter your message and follow the send instructions.\n4. Use Inbox to read replies.",
+        "aliases": [
+          "RECONNECT-US Messaging Service",
+          "Messaging Service",
+          "communications"
+        ],
+        "starter": true,
+        "path": "communications/index.html"
+      },
+      {
+        "tile": "communications",
+        "program": "Messaging Service",
+        "keywords": "message absence contact volunteer",
+        "answer": "Use the service only for RECONNECT-US learning questions or notifying staff of absence. Choose an authorised recipient and send a relevant message. Do not exchange personal contact details."
+      }
+    ]
+  },
+  "staff_tracker": {
+    "topic": {
+      "id": "staff_tracker",
+      "name": "Staff Tracker",
+      "description": "Open the RECONNECT-US staff tracker area for staff records, updates and follow-up tracking.",
+      "programs": [],
+      "guidance": "Staff resource; access depends on permissions."
+    },
+    "entries": [
+      {
+        "tile": "staff_tracker",
+        "program": "Staff Tracker",
+        "keywords": "Staff Tracker Staff Tracker staff tracker",
+        "answer": "1. From the homepage, open Staff Tracker.\n2. Read the opening instructions.\n3. Choose the relevant option shown on screen.\n4. Ask the RECONNECT-US team if you need help with the next step.",
+        "aliases": [
+          "Staff Tracker",
+          "Staff Tracker",
+          "staff tracker"
+        ],
+        "starter": true,
+        "path": "staff-tracker/index.html"
+      }
+    ]
+  },
+  "training_policy": {
+    "topic": {
+      "id": "training_policy",
+      "name": "Training Policy",
+      "description": "Staff training records, verification, and renewal tracking system.",
+      "programs": [],
+      "guidance": "Staff resource; access depends on permissions."
+    },
+    "entries": [
+      {
+        "tile": "training_policy",
+        "program": "Training Policy",
+        "keywords": "Training Policy Training Policy training policy",
+        "answer": "1. From the homepage, open Training Policy.\n2. Read the opening information and scroll through the sections.\n3. Follow the relevant guidance for your task.\n4. Ask the RECONNECT-US team if anything is unclear.",
+        "aliases": [
+          "Training Policy",
+          "Training Policy",
+          "training policy"
+        ],
+        "starter": true,
+        "path": "training-policy/index.html"
+      }
+    ]
+  },
+  "reconnectus_core": {
+    "topic": {
+      "id": "reconnectus_core",
+      "name": "RECONNECT-US Core",
+      "description": "Manage users, roles, permissions and secure app access.",
+      "programs": [
+        {
+          "name": "Access Denied",
+          "description": "",
+          "path": "reconnectus-core/access-denied.html"
+        },
+        {
+          "name": "RECONNECT-US Access Requests — Admin Build 1",
+          "description": "",
+          "path": "reconnectus-core/access-requests.html"
+        },
+        {
+          "name": "RECONNECT-US Request Access",
+          "description": "",
+          "path": "reconnectus-core/request-access.html"
+        }
+      ],
+      "guidance": "Restricted to Super Admin; not a learner resource."
+    },
+    "entries": [
+      {
+        "tile": "reconnectus_core",
+        "program": "Access Denied",
+        "keywords": "Access Denied Access Denied access denied",
+        "answer": "1. From the homepage, open RECONNECT-US Core, then select Access Denied.\n2. Read the opening instructions.\n3. Choose the relevant option shown on screen.\n4. Ask the RECONNECT-US team if you need help with the next step.",
+        "aliases": [
+          "Access Denied",
+          "Access Denied",
+          "access denied"
+        ],
+        "starter": true,
+        "path": "reconnectus-core/access-denied.html"
+      },
+      {
+        "tile": "reconnectus_core",
+        "program": "RECONNECT-US Access Requests — Admin Build 1",
+        "keywords": "RECONNECT-US Access Requests — Admin Build 1 Access Requests — Admin Build 1 access requests",
+        "answer": "1. From the homepage, open RECONNECT-US Core, then select RECONNECT-US Access Requests — Admin Build 1.\n2. Read the opening instructions.\n3. Choose the relevant option shown on screen.\n4. Ask the RECONNECT-US team if you need help with the next step.",
+        "aliases": [
+          "RECONNECT-US Access Requests — Admin Build 1",
+          "Access Requests — Admin Build 1",
+          "access requests"
+        ],
+        "starter": true,
+        "path": "reconnectus-core/access-requests.html"
+      },
+      {
+        "tile": "reconnectus_core",
+        "program": "RECONNECT-US Request Access",
+        "keywords": "RECONNECT-US Request Access Request Access request access",
+        "answer": "1. From the homepage, open RECONNECT-US Core, then select RECONNECT-US Request Access.\n2. Read the opening instructions.\n3. Choose the relevant option shown on screen.\n4. Ask the RECONNECT-US team if you need help with the next step.",
+        "aliases": [
+          "RECONNECT-US Request Access",
+          "Request Access",
+          "request access"
+        ],
+        "starter": true,
+        "path": "reconnectus-core/request-access.html"
+      }
+    ]
+  }
+}
