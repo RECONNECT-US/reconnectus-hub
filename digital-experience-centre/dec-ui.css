@@ -1,0 +1,18 @@
+/* Shared RECONNECT-US Experience Centre status & access interface. */
+#ruDecBar {box-sizing:border-box;position:relative;z-index:8;display:flex;flex-wrap:wrap;gap:9px 12px;align-items:center;justify-content:space-between;padding:9px max(12px,env(safe-area-inset-left));background:#102b3b;color:#e5f2f7;font:600 13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;border-bottom:1px solid #4b6c7a}
+#ruDecBar .ru-dec-controls {display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#ruDecBar button,#ruDecGate button,#ruDecChoice button {font:700 13px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:42px;cursor:pointer;border:1px solid #578e88;color:#effaf6;background:#24574e;padding:9px 13px;border-radius:9px}
+#ruDecBar button:disabled,#ruDecChoice button:disabled {opacity:.6;cursor:wait}
+#ruDecBar button:focus-visible,#ruDecGate button:focus-visible,#ruDecChoice button:focus-visible {outline:3px solid #d3f8d9;outline-offset:2px}
+#ruDecStatus {display:flex;align-items:center;gap:7px;flex:1 1 180px;min-width:0;overflow-wrap:anywhere}
+#ruDecStatus:before {content:"●";color:#f5d18b}
+#ruDecStatus[data-state="saved"]:before {color:#7ce5b8}
+#ruDecStatus[data-state="error"]:before {color:#ff9f90}
+#ruDecGate,#ruDecChoice {box-sizing:border-box;position:fixed;inset:0;background:#0b1a26;z-index:2147483644;display:flex;justify-content:center;align-items:center;padding:18px;color:#eef7f7;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+#ruDecGate>div,#ruDecChoice>div {box-sizing:border-box;width:min(520px,100%);max-height:95vh;overflow:auto;background:#173747;border:1px solid #51808a;border-radius:18px;padding:24px;box-shadow:0 16px 65px #0007}
+#ruDecGate h2,#ruDecChoice h2 {font:800 24px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0 0 12px;color:#fff}
+#ruDecGate p,#ruDecChoice p {margin:0 0 15px;color:#c3dbe2}
+#ruDecChoice .ru-dec-options,#ruDecGate .ru-dec-options{display:flex;flex-wrap:wrap;gap:8px}
+#ruDecChoice button.secondary,#ruDecGate button.secondary{background:#294754;border-color:#688692}
+@media(max-width:520px){#ruDecBar{padding:7px 10px;gap:5px 8px}#ruDecStatus{flex:1 1 100%;font-size:12px}#ruDecBar .ru-dec-controls{width:100%;justify-content:flex-end}#ruDecBar button{min-height:40px;flex:1}}
+@media print {#ruDecBar,#ruDecGate,#ruDecChoice {display:none!important}}

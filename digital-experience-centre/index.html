@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101f31">
+<title>RECONNECT-US | Digital Experience Centre</title>
+<link rel="stylesheet" href="dec-ui.css">
+<style>
+:root{color-scheme:dark;--ink:#edf6fa;--sub:#a9c1d0;--bg:#0b1724;--panel:#14293a;--line:#345263;--accent:#8ce0cf}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 90% 0,#183c4b 0,transparent 45%),var(--bg);color:var(--ink)}
+a{color:inherit}button,a:focus-visible{outline-offset:4px}a:focus-visible{outline:3px solid var(--accent)}
+.brandbar{background:#102333;border-bottom:1px solid #34515e}
+.brandinner{max-width:1260px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:46px;height:46px;border-radius:12px;background:#214c48;border:1px solid #6caca6;display:grid;place-items:center;color:#cbf8e5;font-weight:850;font-size:19px}
+.brand strong{display:block;letter-spacing:.08em;font-weight:800;font-size:15px}.brand small{color:var(--sub);font-size:12px}
+.wrap{max-width:1260px;margin:0 auto;padding:20px 24px 40px}
+.hero{min-height:320px;border-radius:20px;border:1px solid #46616c;overflow:hidden;padding:36px;display:flex;align-items:center;background:linear-gradient(90deg,#0f2535f7 4%,#0f2635e6 43%,#142b3e30),url("centre-banner.jpg") center 48%/cover;box-shadow:0 16px 50px #0004}
+.hero .copy{max-width:660px}.hero h1{font-size:clamp(35px,5.1vw,64px);line-height:1.05;letter-spacing:-.047em;margin:0 0 16px}.hero p{font-size:17px;color:#d4e5e9;max-width:550px;margin:0 0 18px}
+.hero .count{display:inline-flex;align-items:center;border:1px solid #75a89f;background:#163e3ae8;border-radius:8px;padding:9px 12px;color:#bbefe1;font-weight:750;font-size:13px}
+.notice{margin:18px 0;color:#c3d4dc;font-size:13px;display:flex;gap:9px;align-items:flex-start;border:1px solid var(--line);background:#152837;border-radius:10px;padding:12px 14px}
+.notice b{color:#d7e6ee}.section-title{margin:26px 0 12px;font-size:25px;letter-spacing:-.025em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.card{background:linear-gradient(140deg,#1a3141,var(--panel));border:1px solid var(--line);border-radius:15px;padding:17px;display:flex;flex-direction:column;min-height:245px;min-width:0;box-shadow:0 10px 25px #0002}
+.cardhead{display:flex;align-items:center;gap:11px;margin-bottom:10px}.cardicon{font-size:23px;min-width:43px;height:43px;display:grid;place-items:center;border:1px solid #57828a;background:#28434e;border-radius:10px}
+.cardhead small{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.07em;color:#b5d6d9}.card h3{font-size:19px;line-height:1.3;margin:0 0 8px;letter-spacing:-.02em}.card p{color:var(--sub);margin:0 0 16px;font-size:14px;flex:1}
+.dec-card-progress{color:#d4e5e9;font-size:12px;font-weight:700}.dec-track{height:6px;margin:7px 0 13px;background:#2d4958;border-radius:12px;overflow:hidden}.dec-fill{height:100%;background:var(--accent);width:0;transition:width .3s}
+.dec-open{display:inline-flex;justify-content:center;align-items:center;gap:6px;min-height:44px;border-radius:9px;background:#25574e;border:1px solid #61978b;text-decoration:none;font-size:14px;font-weight:750;color:#e5fff2}.dec-open:hover{background:#316d63}
+footer{text-align:center;color:var(--sub);font-size:12px;margin-top:25px}
+#ruDecMenuStatus{border-bottom:1px solid #34515e}#ruDecMenuStatus #ruDecBar{max-width:1260px;margin:auto;border:0;background:transparent;padding-inline:24px}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:28px}}
+@media(max-width:580px){.wrap{padding:12px 12px 25px}.brandinner{padding:13px 12px}.hero{padding:22px;min-height:300px;background-image:linear-gradient(90deg,#0f2535f7,#0f2635db),url("centre-banner.jpg")}.hero p{font-size:15px}.grid{grid-template-columns:1fr}.card{min-height:0}.section-title{font-size:23px}#ruDecMenuStatus #ruDecBar{padding-inline:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="brandbar"><div class="brandinner"><div class="brand"><div class="mark" aria-hidden="true">RU</div><div><strong>RECONNECT-US</strong><small>Digital learning and confidence</small></div></div></div></header>
+<div id="ruDecMenuStatus"></div>
+<main class="wrap">
+<section class="hero"><div class="copy"><h1>Digital Experience Centre</h1><p>Explore ten interactive, real-world practice programmes. Learn digital skills, investigate online risks, solve challenges and build confidence at your own pace.</p><span class="count" id="dec-menu-count">Loading your training record…</span></div></section>
+<div class="notice"><span aria-hidden="true">ⓘ</span><div><b>Safe, fictional training.</b> No real banking, employment applications, emergency calls or investigations are carried out. Use fictional information only. Your account progress syncs when the save indicator confirms it.</div></div>
+<h2 class="section-title">Choose a programme</h2>
+<div class="grid" id="dec-programmes">
+<article class="card" data-dec-id="digital-crime-investigation-centre"><div class="cardhead"><span class="cardicon" aria-hidden="true">🔎</span><small>Online safety</small></div><h3>Digital Crime Investigation Centre</h3><p>Investigate eight fictional cases using evidence, witness interviews and case reports.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="digital-crime-investigation-centre/index.html">Open programme</a></article>
+<article class="card" data-dec-id="virtual-banking-academy"><div class="cardhead"><span class="cardicon" aria-hidden="true">£</span><small>Digital banking</small></div><h3>Virtual Banking Academy</h3><p>Practise banking, budgeting and account safety using fictional money and transactions.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="virtual-banking-academy/index.html">Open programme</a></article>
+<article class="card" data-dec-id="digital-britain-simulator"><div class="cardhead"><span class="cardicon" aria-hidden="true">🏛</span><small>Everyday services</small></div><h3>Digital Britain Simulator</h3><p>Use simulated public services, appointments, applications and everyday digital forms.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="digital-britain-simulator/index.html">Open programme</a></article>
+<article class="card" data-dec-id="ai-discovery-laboratory"><div class="cardhead"><span class="cardicon" aria-hidden="true">✦</span><small>AI literacy</small></div><h3>AI Discovery Laboratory</h3><p>Explore AI prompting, verification, privacy, bias and responsible use in interactive experiments.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="ai-discovery-laboratory/index.html">Open programme</a></article>
+<article class="card" data-dec-id="digital-emergency-response-centre"><div class="cardhead"><span class="cardicon" aria-hidden="true">✚</span><small>Decision-making</small></div><h3>Digital Emergency Response Centre</h3><p>Work through fictional incidents, recognise urgency and choose appropriate responses.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="digital-emergency-response-centre/index.html">Open programme</a></article>
+<article class="card" data-dec-id="virtual-technology-repair-centre"><div class="cardhead"><span class="cardicon" aria-hidden="true">⚙</span><small>Troubleshooting</small></div><h3>Virtual Technology Repair Centre</h3><p>Diagnose simulated device faults, test evidence and complete practice repair jobs.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="virtual-technology-repair-centre/index.html">Open programme</a></article>
+<article class="card" data-dec-id="virtual-high-street"><div class="cardhead"><span class="cardicon" aria-hidden="true">⌂</span><small>Everyday living</small></div><h3>The Virtual High Street</h3><p>Practise shopping, travel, booking, payments and online safety in a simulated town.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="virtual-high-street/index.html">Open programme</a></article>
+<article class="card" data-dec-id="digital-employment-agency"><div class="cardhead"><span class="cardicon" aria-hidden="true">▣</span><small>Employment</small></div><h3>Digital Employment Agency</h3><p>Explore fictional vacancies, create a sample CV, practise applications and interviews.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="digital-employment-agency/index.html">Open programme</a></article>
+<article class="card" data-dec-id="truth-behind-the-headlines"><div class="cardhead"><span class="cardicon" aria-hidden="true">▤</span><small>Media literacy</small></div><h3>The Truth Behind the Headlines</h3><p>Check sources, compare evidence and distinguish supported claims from misleading headlines.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="truth-behind-the-headlines/index.html">Open programme</a></article>
+<article class="card" data-dec-id="digital-escape-room"><div class="cardhead"><span class="cardicon" aria-hidden="true">🔑</span><small>Digital challenge</small></div><h3>Digital Escape Room</h3><p>Explore eight rooms, solve twenty puzzles, collect access clues and unlock the final exit.</p><div class="dec-card-progress">Checking progress…</div><div class="dec-track" aria-hidden="true"><div class="dec-fill"></div></div><a class="dec-open" href="digital-escape-room/index.html">Open programme</a></article>
+</div><footer>RECONNECT-US · Digital Experience Centre · Educational simulations</footer></main>
+<script src="dec-bootstrap.js" data-program="menu"></script>
+</body></html>
